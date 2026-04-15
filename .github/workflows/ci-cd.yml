@@ -14,6 +14,7 @@ jobs:
     env:
       APP_ENV: testing
       APP_DEBUG: true
+      APP_KEY: base64:7W63Ic5NvWbrBJZ8hSp9KGQLQzANQsDfqD7M6NjfzbA=
       DB_CONNECTION: sqlite
       DB_DATABASE: database/database.sqlite
       CACHE_DRIVER: file
@@ -23,19 +24,19 @@ jobs:
 
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Setup PHP
         uses: shivammathur/setup-php@v2
         with:
           php-version: "8.2"
           coverage: none
-          extensions: mbstring, pdo, pdo_sqlite, sqlite3, fileinfo
+          extensions: mbstring, pdo_sqlite, sqlite3, fileinfo
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
-          node-version: "20"
+          node-version: "22"
           cache: npm
 
       - name: Install PHP dependencies
@@ -46,8 +47,11 @@ jobs:
 
       - name: Prepare environment
         run: |
-          cp .env.example .env
-          php artisan key:generate
+          if [ -f .env.example ]; then
+            cp .env.example .env
+          else
+            touch .env
+          fi
           mkdir -p database
           touch database/database.sqlite
 
