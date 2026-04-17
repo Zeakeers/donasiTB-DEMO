@@ -7,24 +7,29 @@
     </svg>
 </a>
 
+@php
+    $isHome = request()->is('/');
+    $isLaporan = request()->is('laporan');
+@endphp
+
 <!-- Bottom Navigation -->
 <nav
     class="fixed bottom-0 w-full max-w-md mx-auto bg-white border-t border-gray-200 flex justify-around items-center py-2 z-50 shadow-[0_-2px_10px_rgba(0,0,0,0.05)]">
-    <a href="#" class="flex flex-col items-center p-2 text-[#02A6E0]">
+    <a href="{{ url('/') }}" class="flex flex-col items-center p-2 {{ $isHome ? 'text-[#02A6E0]' : 'text-gray-400 hover:text-[#02A6E0] transition-colors' }}">
         <svg class="w-6 h-6 mb-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                 d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6">
             </path>
         </svg>
-        <span class="text-[10px] font-medium text-[#02A6E0] font-bold border-b-2 border-[#02A6E0] pb-0.5">Home</span>
+        <span class="text-[10px] {{ $isHome ? 'font-bold border-b-2 border-[#02A6E0] pb-0.5' : 'font-medium' }}">Home</span>
     </a>
-    <a href="#" class="flex flex-col items-center p-2 text-gray-400 hover:text-[#02A6E0] transition-colors">
+    <a href="{{ url('/laporan') }}" class="flex flex-col items-center p-2 {{ $isLaporan ? 'text-[#02A6E0]' : 'text-gray-400 hover:text-[#02A6E0] transition-colors' }}">
         <svg class="w-6 h-6 mb-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                 d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9.5a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z">
             </path>
         </svg>
-        <span class="text-[10px] font-medium">Laporan</span>
+        <span class="text-[10px] {{ $isLaporan ? 'font-bold border-b-2 border-[#02A6E0] pb-0.5' : 'font-medium' }}">Laporan</span>
     </a>
     <!-- <a href="#" class="flex flex-col items-center p-2 text-gray-400 hover:text-[#02A6E0] transition-colors">
         <svg class="w-6 h-6 mb-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.15M18 13a3 3 0 100-6M5.436 13.683A4.001 4.001 0 017 6h1.832c4.1 0 7.625-1.234 9.168-3v14c-1.543-1.766-5.067-3-9.168-3H7a3.988 3.988 0 01-1.564-.317z"></path></svg>
