@@ -144,143 +144,23 @@
                 <div id="campaign-container"
                     class="grid grid-cols-2 gap-3 auto-rows-fr transition-opacity duration-200 ease-in-out opacity-100 pb-6">
 
-                    <!-- News Item 1 -->
-                    <div
-                        class="campaign-item flex flex-col h-full bg-white border border-gray-100 rounded-xl overflow-hidden shadow-sm shadow-black/5 hover:shadow-md transition-shadow">
-                        <div
-                            class="campaign-img-wrapper w-full h-28 bg-gray-200 relative shrink-0 flex items-center justify-center">
-                            <svg class="w-6 h-6 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z">
-                                </path>
-                            </svg>
+                    @foreach($laporans as $laporan)
+                    <a href="/laporan/{{ $laporan['id'] }}" class="campaign-item flex flex-col h-full bg-white border border-gray-100 rounded-xl overflow-hidden shadow-sm shadow-black/5 hover:shadow-md transition-shadow">
+                        <div class="campaign-img-wrapper w-full h-28 bg-gray-200 relative shrink-0 flex items-center justify-center">
+                            <img src="{{ $laporan['image'] }}" alt="{{ $laporan['title'] }}" class="w-full h-full object-cover">
                         </div>
                         <div class="campaign-text-wrapper w-full p-3 flex flex-col flex-1">
-                            <h3 class="font-bold text-xs leading-snug text-[#213F9A] line-clamp-2 h-8">Lorem ipsum dolor sit amet consectetur adipiscing elit</h3>
-                            <p class="news-summary text-[10px] text-gray-500 mt-1.5 line-clamp-2 flex-grow">Pemerintah telah menyalurkan bantuan berupa sembako dan kebutuhan operasional sehari-hari.</p>
+                            <h3 class="font-bold text-xs leading-snug text-[#213F9A] line-clamp-2 h-8">{{ $laporan['title'] }}</h3>
+                            <p class="news-summary text-[10px] text-gray-500 mt-1.5 line-clamp-2 flex-grow">{{ $laporan['summary'] }}</p>
                             <div class="mt-auto pt-2 text-wrapper-bottom w-full">
                                 <div class="flex items-center text-gray-400 text-[9px] font-medium">
                                     <svg class="w-3 h-3 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
-                                    12 Okt 2023
+                                    {{ $laporan['date'] }}
                                 </div>
                             </div>
                         </div>
-                    </div>
-
-                    <!-- News Item 2 -->
-                    <div
-                        class="campaign-item flex flex-col h-full bg-white border border-gray-100 rounded-xl overflow-hidden shadow-sm shadow-black/5 hover:shadow-md transition-shadow">
-                        <div
-                            class="campaign-img-wrapper w-full h-28 bg-gray-200 relative shrink-0 flex items-center justify-center">
-                            <svg class="w-6 h-6 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z">
-                                </path>
-                            </svg>
-                        </div>
-                        <div class="campaign-text-wrapper w-full p-3 flex flex-col flex-1">
-                            <h3 class="font-bold text-xs leading-snug text-[#213F9A] line-clamp-2 h-8">Sed do eiusmod tempor incididunt ut labore</h3>
-                            <p class="news-summary text-[10px] text-gray-500 mt-1.5 line-clamp-2 flex-grow">Distribusi berjalan lancar, masyarakat menyambut antusias program rutin kemanusiaan ini.</p>
-                            <div class="mt-auto pt-2 text-wrapper-bottom w-full">
-                                <div class="flex items-center text-gray-400 text-[9px] font-medium">
-                                    <svg class="w-3 h-3 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
-                                    10 Okt 2023
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- News Item 3 -->
-                    <div
-                        class="campaign-item flex flex-col h-full bg-white border border-gray-100 rounded-xl overflow-hidden shadow-sm shadow-black/5 hover:shadow-md transition-shadow">
-                        <div
-                            class="campaign-img-wrapper w-full h-28 bg-gray-200 relative shrink-0 flex items-center justify-center">
-                            <svg class="w-6 h-6 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z">
-                                </path>
-                            </svg>
-                        </div>
-                        <div class="campaign-text-wrapper w-full p-3 flex flex-col flex-1">
-                            <h3 class="font-bold text-xs leading-snug text-[#213F9A] line-clamp-2 h-8">Ut enim ad minim veniam quis nostrud exercitation</h3>
-                            <p class="news-summary text-[10px] text-gray-500 mt-1.5 line-clamp-2 flex-grow">Kesehatan adalah bagian penting dari setiap pertumbuhan masyarakat modern yang berkelanjutan.</p>
-                            <div class="mt-auto pt-2 text-wrapper-bottom w-full">
-                                <div class="flex items-center text-gray-400 text-[9px] font-medium">
-                                    <svg class="w-3 h-3 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
-                                    08 Okt 2023
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- News Item 4 -->
-                    <div
-                        class="campaign-item flex flex-col h-full bg-white border border-gray-100 rounded-xl overflow-hidden shadow-sm shadow-black/5 hover:shadow-md transition-shadow">
-                        <div
-                            class="campaign-img-wrapper w-full h-28 bg-gray-200 relative shrink-0 flex items-center justify-center">
-                            <svg class="w-6 h-6 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z">
-                                </path>
-                            </svg>
-                        </div>
-                        <div class="campaign-text-wrapper w-full p-3 flex flex-col flex-1">
-                            <h3 class="font-bold text-xs leading-snug text-[#213F9A] line-clamp-2 h-8">Duis aute irure dolor in reprehenderit in voluptate</h3>
-                            <p class="news-summary text-[10px] text-gray-500 mt-1.5 line-clamp-2 flex-grow">Berita ini berisikan informasi penting seputar dunia kemanusiaan internasional saat ini.</p>
-                            <div class="mt-auto pt-2 text-wrapper-bottom w-full">
-                                <div class="flex items-center text-gray-400 text-[9px] font-medium">
-                                    <svg class="w-3 h-3 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
-                                    05 Okt 2023
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- News Item 5 -->
-                    <div
-                        class="campaign-item flex flex-col h-full bg-white border border-gray-100 rounded-xl overflow-hidden shadow-sm shadow-black/5 hover:shadow-md transition-shadow">
-                        <div
-                            class="campaign-img-wrapper w-full h-28 bg-gray-200 relative shrink-0 flex items-center justify-center">
-                            <svg class="w-6 h-6 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z">
-                                </path>
-                            </svg>
-                        </div>
-                        <div class="campaign-text-wrapper w-full p-3 flex flex-col flex-1">
-                            <h3 class="font-bold text-xs leading-snug text-[#213F9A] line-clamp-2 h-8">Excepteur sint occaecat cupidatat non proident</h3>
-                            <p class="news-summary text-[10px] text-gray-500 mt-1.5 line-clamp-2 flex-grow">Inilah rincian penyaluran bantuan yang telah diamanatkan oleh para donatur setia.</p>
-                            <div class="mt-auto pt-2 text-wrapper-bottom w-full">
-                                <div class="flex items-center text-gray-400 text-[9px] font-medium">
-                                    <svg class="w-3 h-3 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
-                                    02 Okt 2023
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- News Item 6 -->
-                    <div
-                        class="campaign-item flex flex-col h-full bg-white border border-gray-100 rounded-xl overflow-hidden shadow-sm shadow-black/5 hover:shadow-md transition-shadow">
-                        <div
-                            class="campaign-img-wrapper w-full h-28 bg-gray-200 relative shrink-0 flex items-center justify-center">
-                            <svg class="w-6 h-6 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z">
-                                </path>
-                            </svg>
-                        </div>
-                        <div class="campaign-text-wrapper w-full p-3 flex flex-col flex-1">
-                            <h3 class="font-bold text-xs leading-snug text-[#213F9A] line-clamp-2 h-8">Sunt in culpa qui officia deserunt mollit anim id</h3>
-                            <p class="news-summary text-[10px] text-gray-500 mt-1.5 line-clamp-2 flex-grow">Kolaborasi bersama pihak terkait telah membuahkan hasil nyata dalam peningkatan pelayanan.</p>
-                            <div class="mt-auto pt-2 text-wrapper-bottom w-full">
-                                <div class="flex items-center text-gray-400 text-[9px] font-medium">
-                                    <svg class="w-3 h-3 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
-                                    01 Okt 2023
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+                    </a>
+                    @endforeach
                 </div>
 
                 <!-- Pagination -->
