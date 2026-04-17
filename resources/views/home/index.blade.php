@@ -209,216 +209,42 @@
                 </div>
 
                 <div class="flex gap-4 overflow-x-auto no-scrollbar pb-2 snap-x">
-                    <!-- Card 1 -->
-                    <div
-                        class="min-w-[260px] max-w-[260px] border border-gray-100 rounded-xl shadow-[0_4px_12px_rgba(0,0,0,0.05)] bg-white overflow-hidden flex flex-col shrink-0 snap-start relative">
-                        <div
-                            class="w-full h-36 bg-gray-200 flex flex-col items-center justify-center border-b border-gray-100 relative">
-                            <svg class="w-8 h-8 text-gray-400 mb-1" fill="none" stroke="currentColor"
-                                viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z">
-                                </path>
-                            </svg>
-                            <span class="text-xs text-gray-500">Image Campaign</span>
-                            <div
-                                class="absolute bottom-2 right-2 text-[10px] text-white bg-black/50 px-2 py-0.5 rounded-full flex gap-1 items-center">
+                    @foreach($campaigns as $campaign)
+                    <div class="min-w-[260px] max-w-[260px] border border-gray-100 rounded-xl shadow-[0_4px_12px_rgba(0,0,0,0.05)] bg-white overflow-hidden flex flex-col shrink-0 snap-start relative">
+                        <div class="w-full h-36 bg-gray-200 flex flex-col items-center justify-center border-b border-gray-100 relative">
+                            <img src="{{ $campaign['image'] }}" alt="{{ $campaign['title'] }}" class="w-full h-full object-cover">
+                            <div class="absolute bottom-2 right-2 text-[10px] text-white bg-black/50 px-2 py-0.5 rounded-full flex gap-1 items-center">
                                 <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
-                                    <path fill-rule="evenodd"
-                                        d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z"
-                                        clip-rule="evenodd"></path>
+                                    <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"></path>
                                 </svg>
                                 Verified
                             </div>
                         </div>
                         <div class="p-3.5 flex flex-col flex-grow">
-                            <div class="text-xs text-gray-500 mb-1.5 flex items-center gap-1 font-medium">
-                                Ramadhan <span class="text-yellow-400">★</span>
-                            </div>
                             <h3 class="font-bold text-sm leading-tight text-gray-800 mb-4 h-10 line-clamp-2">
-                                RAMADHAN PENUH BERKAH, SAATNYA BERBAGI KEBAIKAN
+                                {{ strtoupper($campaign['title']) }}
                             </h3>
 
                             <div class="mt-auto">
                                 <p class="text-[11px] text-gray-500 mb-0.5">Terkumpul</p>
-                                <p class="font-bold text-[#213F9A] text-base mb-2">Rp852.618</p>
+                                <p class="font-bold text-[#213F9A] text-base mb-2">{{ $campaign['amount_raised'] }}</p>
 
                                 <div class="w-full bg-gray-200 rounded-full h-1.5 mb-2">
-                                    <div class="bg-[#02A6E0] h-1.5 rounded-full" style="width: 9%"></div>
+                                    <div class="bg-[#02A6E0] h-1.5 rounded-full" style="width: {{ $campaign['progress_percentage'] }}%"></div>
                                 </div>
                                 <div class="flex justify-between text-[10px] text-gray-500 mb-4 font-medium">
-                                    <span>9% terkumpul</span>
-                                    <span>∞ hari lagi</span>
+                                    <span>{{ $campaign['progress_percentage'] }}% terkumpul</span>
+                                    <span>{{ $campaign['days_left'] }} hari lagi</span>
                                 </div>
 
-                                <button
-                                    class="w-full bg-[#02A6E0] hover:bg-[#213F9A] transition-colors text-white font-semibold text-sm py-2 rounded-lg flex justify-center items-center gap-1.5 shadow-sm">
-                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                            d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z">
-                                        </path>
-                                    </svg>
+                                <button class="w-full bg-[#02A6E0] hover:bg-[#213F9A] transition-colors text-white font-semibold text-sm py-2 rounded-lg flex justify-center items-center gap-1.5 shadow-sm">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path></svg>
                                     Donasi Sekarang!
                                 </button>
                             </div>
                         </div>
                     </div>
-
-                    <!-- Card 2 -->
-                    <div
-                        class="min-w-[260px] max-w-[260px] border border-gray-100 rounded-xl shadow-[0_4px_12px_rgba(0,0,0,0.05)] bg-white overflow-hidden flex flex-col shrink-0 snap-start relative">
-                        <div
-                            class="w-full h-36 bg-gray-200 flex flex-col items-center justify-center border-b border-gray-100 relative">
-                            <svg class="w-8 h-8 text-gray-400 mb-1" fill="none" stroke="currentColor"
-                                viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z">
-                                </path>
-                            </svg>
-                            <span class="text-xs text-gray-500">Image Campaign</span>
-                            <div
-                                class="absolute bottom-2 right-2 text-[10px] text-white bg-black/50 px-2 py-0.5 rounded-full flex gap-1 items-center">
-                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
-                                    <path fill-rule="evenodd"
-                                        d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z"
-                                        clip-rule="evenodd"></path>
-                                </svg>
-                                Verified
-                            </div>
-                        </div>
-                        <div class="p-3.5 flex flex-col flex-grow">
-                            <div class="text-xs text-gray-500 mb-1.5 flex items-center gap-1 font-medium">
-                                Ramadhan <span class="text-yellow-400">★</span>
-                            </div>
-                            <h3 class="font-bold text-sm leading-tight text-gray-800 mb-4 h-10 line-clamp-2">
-                                SANTUNAN ANAK YATIM DHUAFA
-                            </h3>
-
-                            <div class="mt-auto">
-                                <p class="text-[11px] text-gray-500 mb-0.5">Terkumpul</p>
-                                <p class="font-bold text-[#213F9A] text-base mb-2">Rp300.927</p>
-
-                                <div class="w-full bg-gray-200 rounded-full h-1.5 mb-2">
-                                    <div class="bg-[#02A6E0] h-1.5 rounded-full" style="width: 3%"></div>
-                                </div>
-                                <div class="flex justify-between text-[10px] text-gray-500 mb-4 font-medium">
-                                    <span>3% terkumpul</span>
-                                    <span>∞ hari lagi</span>
-                                </div>
-
-                                <button
-                                    class="w-full bg-[#02A6E0] hover:bg-[#213F9A] transition-colors text-white font-semibold text-sm py-2 rounded-lg flex justify-center items-center gap-1.5 shadow-sm">
-                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                            d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z">
-                                        </path>
-                                    </svg>
-                                    Donasi Sekarang!
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Card 3 -->
-                    <div
-                        class="min-w-[260px] max-w-[260px] border border-gray-100 rounded-xl shadow-[0_4px_12px_rgba(0,0,0,0.05)] bg-white overflow-hidden flex flex-col shrink-0 snap-start relative">
-                        <div
-                            class="w-full h-36 bg-gray-200 flex flex-col items-center justify-center border-b border-gray-100 relative">
-                            <svg class="w-8 h-8 text-gray-400 mb-1" fill="none" stroke="currentColor"
-                                viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z">
-                                </path>
-                            </svg>
-                            <span class="text-xs text-gray-500">Image Campaign</span>
-                        </div>
-                        <div class="p-3.5 flex flex-col flex-grow">
-                            <div class="text-xs text-gray-500 mb-1.5 flex items-center gap-1 font-medium">
-                                Kemanusiaan
-                            </div>
-                            <h3 class="font-bold text-sm leading-tight text-gray-800 mb-4 h-10 line-clamp-2">
-                                BANTUAN DARURAT KORBAN BANJIR BANDANG
-                            </h3>
-
-                            <div class="mt-auto">
-                                <p class="text-[11px] text-gray-500 mb-0.5">Terkumpul</p>
-                                <p class="font-bold text-[#213F9A] text-base mb-2">Rp15.250.000</p>
-
-                                <div class="w-full bg-gray-200 rounded-full h-1.5 mb-2">
-                                    <div class="bg-[#02A6E0] h-1.5 rounded-full" style="width: 45%"></div>
-                                </div>
-                                <div class="flex justify-between text-[10px] text-gray-500 mb-4 font-medium">
-                                    <span>45% terkumpul</span>
-                                    <span>12 hari lagi</span>
-                                </div>
-
-                                <button
-                                    class="w-full bg-[#02A6E0] hover:bg-[#213F9A] transition-colors text-white font-semibold text-sm py-2 rounded-lg flex justify-center items-center gap-1.5 shadow-sm">
-                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                            d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z">
-                                        </path>
-                                    </svg>
-                                    Donasi Sekarang!
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Card 4 -->
-                    <div
-                        class="min-w-[260px] max-w-[260px] border border-gray-100 rounded-xl shadow-[0_4px_12px_rgba(0,0,0,0.05)] bg-white overflow-hidden flex flex-col shrink-0 snap-start relative">
-                        <div
-                            class="w-full h-36 bg-gray-200 flex flex-col items-center justify-center border-b border-gray-100 relative">
-                            <svg class="w-8 h-8 text-gray-400 mb-1" fill="none" stroke="currentColor"
-                                viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z">
-                                </path>
-                            </svg>
-                            <span class="text-xs text-gray-500">Image Campaign</span>
-                            <div
-                                class="absolute bottom-2 right-2 text-[10px] text-white bg-black/50 px-2 py-0.5 rounded-full flex gap-1 items-center">
-                                <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
-                                    <path fill-rule="evenodd"
-                                        d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z"
-                                        clip-rule="evenodd"></path>
-                                </svg>
-                                Verified
-                            </div>
-                        </div>
-                        <div class="p-3.5 flex flex-col flex-grow">
-                            <div class="text-xs text-gray-500 mb-1.5 flex items-center gap-1 font-medium">
-                                Pendidikan
-                            </div>
-                            <h3 class="font-bold text-sm leading-tight text-gray-800 mb-4 h-10 line-clamp-2">
-                                BEASISWA PENDIDIKAN UNTUK PENGHAFAL QURAN
-                            </h3>
-
-                            <div class="mt-auto">
-                                <p class="text-[11px] text-gray-500 mb-0.5">Terkumpul</p>
-                                <p class="font-bold text-[#213F9A] text-base mb-2">Rp4.100.000</p>
-
-                                <div class="w-full bg-gray-200 rounded-full h-1.5 mb-2">
-                                    <div class="bg-[#02A6E0] h-1.5 rounded-full" style="width: 25%"></div>
-                                </div>
-                                <div class="flex justify-between text-[10px] text-gray-500 mb-4 font-medium">
-                                    <span>25% terkumpul</span>
-                                    <span>5 hari lagi</span>
-                                </div>
-
-                                <button
-                                    class="w-full bg-[#02A6E0] hover:bg-[#213F9A] transition-colors text-white font-semibold text-sm py-2 rounded-lg flex justify-center items-center gap-1.5 shadow-sm">
-                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                            d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z">
-                                        </path>
-                                    </svg>
-                                    Donasi Sekarang!
-                                </button>
-                            </div>
-                        </div>
-                    </div>
+                    @endforeach
                 </div>
             </section>
 
@@ -459,120 +285,25 @@
 
                 <!-- Campaign List -->
                 <div id="campaign-container" class="space-y-3 transition-opacity duration-200 ease-in-out opacity-100">
-                    <!-- Campaign Item 1 -->
-                    <div
-                        class="campaign-item flex flex-row bg-white border border-gray-100 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
-                        <div
-                            class="campaign-img-wrapper w-[45%] h-28 bg-gray-200 relative shrink-0 flex items-center justify-center">
-                            <!-- Placeholder Image -->
-                            <svg class="w-6 h-6 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z">
-                                </path>
-                            </svg>
+                    @foreach($campaigns as $campaign)
+                    <div class="campaign-item flex flex-row bg-white border border-gray-100 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+                        <div class="campaign-img-wrapper w-[45%] h-28 bg-gray-200 relative shrink-0 flex items-center justify-center">
+                            <img src="{{ $campaign['image'] }}" alt="{{ $campaign['title'] }}" class="w-full h-full object-cover">
                         </div>
                         <div class="campaign-text-wrapper w-[55%] p-3 flex flex-col justify-between">
-                            <h3 class="font-bold text-xs leading-snug text-gray-800 line-clamp-2">Kurban Sapi 1/7 untuk
-                                Aceh & Sumatera</h3>
+                            <h3 class="font-bold text-xs leading-snug text-gray-800 line-clamp-2">{{ $campaign['title'] }}</h3>
                             <div class="mt-2 text-wrapper-bottom">
                                 <div class="w-full bg-gray-200 rounded-full h-1.5 mb-1.5">
-                                    <div class="bg-[#02A6E0] h-1.5 rounded-full" style="width: 15%"></div>
+                                    <div class="bg-[#02A6E0] h-1.5 rounded-full" style="width: {{ $campaign['progress_percentage'] }}%"></div>
                                 </div>
                                 <div class="flex justify-between items-end">
-                                    <span class="font-bold text-[#213F9A] text-[11px] campaign-price">Rp
-                                        17.700.180</span>
-                                    <span class="text-[9px] text-gray-500 font-medium campaign-days">41 Hari lagi</span>
+                                    <span class="font-bold text-[#213F9A] text-[11px] campaign-price">{{ $campaign['amount_raised'] }}</span>
+                                    <span class="text-[9px] text-gray-500 font-medium campaign-days">{{ $campaign['days_left'] }} Hari lagi</span>
                                 </div>
                             </div>
                         </div>
                     </div>
-
-                    <!-- Campaign Item 2 -->
-                    <div
-                        class="campaign-item flex flex-row bg-white border border-gray-100 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
-                        <div
-                            class="campaign-img-wrapper w-[45%] h-28 bg-gray-200 relative shrink-0 flex items-center justify-center">
-                            <svg class="w-6 h-6 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z">
-                                </path>
-                            </svg>
-                        </div>
-                        <div class="campaign-text-wrapper w-[55%] p-3 flex flex-col justify-between">
-                            <h3 class="font-bold text-xs leading-snug text-gray-800 line-clamp-2">Kurban untuk Sudan
-                            </h3>
-                            <div class="mt-2 text-wrapper-bottom">
-                                <div class="w-full bg-gray-200 rounded-full h-1.5 mb-1.5">
-                                    <div class="bg-[#02A6E0] h-1.5 rounded-full" style="width: 5%"></div>
-                                </div>
-                                <div class="flex justify-between items-end">
-                                    <span class="font-bold text-[#213F9A] text-[11px] campaign-price">Rp
-                                        19.650.000</span>
-                                    <span class="text-[9px] text-gray-500 font-medium campaign-days">40 Hari lagi</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Campaign Item 3 -->
-                    <div
-                        class="campaign-item flex flex-row bg-white border border-gray-100 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
-                        <div
-                            class="campaign-img-wrapper w-[45%] h-28 bg-gray-200 relative shrink-0 flex items-center justify-center">
-                            <svg class="w-6 h-6 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z">
-                                </path>
-                            </svg>
-                        </div>
-                        <div class="campaign-text-wrapper w-[55%] p-3 flex flex-col justify-between">
-                            <h3 class="font-bold text-xs leading-snug text-gray-800 line-clamp-2">Sedekah Pangan untuk
-                                Sumatera, Sudan, dan Palestina</h3>
-                            <div class="mt-2 text-wrapper-bottom">
-                                <div class="w-full bg-gray-200 rounded-full h-1.5 mb-1.5">
-                                    <div class="bg-[#02A6E0] h-1.5 rounded-full" style="width: 45%"></div>
-                                </div>
-                                <div class="flex justify-between items-end">
-                                    <span class="font-bold text-[#213F9A] text-[11px] campaign-price">Rp
-                                        215.475.063</span>
-                                    <span class="text-[9px] text-gray-500 font-medium campaign-days">∞</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Campaign Item 4 -->
-                    <div
-                        class="campaign-item flex flex-row bg-white border border-gray-100 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
-                        <div
-                            class="campaign-img-wrapper w-[45%] h-28 bg-gray-200 relative shrink-0 flex items-center justify-center">
-                            <svg class="w-6 h-6 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z">
-                                </path>
-                            </svg>
-                        </div>
-                        <div class="campaign-text-wrapper w-[55%] p-3 flex flex-col justify-between">
-                            <h3 class="font-bold text-xs leading-snug text-gray-800 line-clamp-2">Sedekah daging untuk
-                                Indonesia Palestina</h3>
-                            <div class="mt-2 text-wrapper-bottom">
-                                <div class="w-full bg-gray-200 rounded-full h-1.5 mb-1.5">
-                                    <div class="bg-[#02A6E0] h-1.5 rounded-full" style="width: 8%"></div>
-                                </div>
-                                <div class="flex justify-between items-end">
-                                    <span class="font-bold text-[#213F9A] text-[11px] campaign-price">Rp 580.000</span>
-                                    <button
-                                        class="bg-blue-50 p-1 rounded-full text-[#02A6E0] hover:bg-[#02A6E0] hover:text-white transition-colors">
-                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"
-                                            stroke-width="2">
-                                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7">
-                                            </path>
-                                        </svg>
-                                    </button>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+                    @endforeach
                 </div>
 
                 <div class="mt-6 mb-2 flex justify-center pb-8">
