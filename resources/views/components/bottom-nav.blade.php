@@ -15,35 +15,21 @@
 <!-- Bottom Navigation -->
 <nav
     class="fixed bottom-0 w-full max-w-md mx-auto bg-white border-t border-gray-200 flex justify-around items-center py-2 z-50 shadow-[0_-2px_10px_rgba(0,0,0,0.05)]">
-    <a href="{{ url('/') }}" class="flex flex-col items-center p-2 {{ $isHome ? 'text-[#02A6E0]' : 'text-gray-400 hover:text-[#02A6E0] transition-colors' }}">
-        <svg class="w-6 h-6 mb-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6">
-            </path>
-        </svg>
-        <span class="text-[10px] {{ $isHome ? 'font-bold border-b-2 border-[#02A6E0] pb-0.5' : 'font-medium' }}">Home</span>
+    <a href="{{ url('/') }}" class="flex flex-col items-center p-2 transition-all duration-300">
+        <img src="{{ asset('images/Icon menu/Icon beranda.webp') }}" alt="Home"
+            class="w-6 h-6 mb-1 {{ $isHome ? 'opacity-100' : 'opacity-40 hover:opacity-100' }} transition-opacity">
+        <span
+            class="text-[10px] {{ $isHome ? 'text-[#213F9A] font-bold border-b-2 border-[#213F9A] pb-0.5' : 'text-gray-400 font-medium' }}">Home</span>
     </a>
-    <a href="{{ url('/laporan') }}" class="flex flex-col items-center p-2 {{ $isLaporan ? 'text-[#02A6E0]' : 'text-gray-400 hover:text-[#02A6E0] transition-colors' }}">
-        <svg class="w-6 h-6 mb-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9.5a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z">
-            </path>
-        </svg>
-        <span class="text-[10px] {{ $isLaporan ? 'font-bold border-b-2 border-[#02A6E0] pb-0.5' : 'font-medium' }}">Laporan</span>
+    <a href="{{ url('/laporan') }}" class="flex flex-col items-center p-2 transition-all duration-300">
+        <img src="{{ asset('images/Icon menu/Icon program.webp') }}" alt="Program"
+            class="w-6 h-6 mb-1 {{ $isLaporan ? 'opacity-100' : 'opacity-40 hover:opacity-100' }} transition-opacity">
+        <span
+            class="text-[10px] {{ $isLaporan ? 'text-[#213F9A] font-bold border-b-2 border-[#213F9A] pb-0.5' : 'text-gray-400 font-medium' }}">Laporan</span>
     </a>
-    <!-- <a href="#" class="flex flex-col items-center p-2 text-gray-400 hover:text-[#02A6E0] transition-colors">
-        <svg class="w-6 h-6 mb-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.15M18 13a3 3 0 100-6M5.436 13.683A4.001 4.001 0 017 6h1.832c4.1 0 7.625-1.234 9.168-3v14c-1.543-1.766-5.067-3-9.168-3H7a3.988 3.988 0 01-1.564-.317z"></path></svg>
-        <span class="text-[10px] font-medium">Donasi</span>
-    </a> -->
-    <!-- <a href="#" class="flex flex-col items-center p-2 text-gray-400 hover:text-[#02A6E0] transition-colors">
-        <svg class="w-6 h-6 mb-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
-        <span class="text-[10px] font-medium">Galang Dana</span>
-    </a> -->
-    <a href="#" class="flex flex-col items-center p-2 text-gray-400 hover:text-[#02A6E0] transition-colors">
-        <svg class="w-6 h-6 mb-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
-        </svg>
-        <span class="text-[10px] font-medium">Profil</span>
+    <a href="#" class="flex flex-col items-center p-2 transition-all duration-300">
+        <img src="{{ asset('images/Icon menu/Icon profil.webp') }}" alt="Profil"
+            class="w-6 h-6 mb-1 opacity-40 hover:opacity-100 transition-opacity">
+        <span class="text-[10px] text-gray-400 font-medium">Profil</span>
     </a>
 </nav>
