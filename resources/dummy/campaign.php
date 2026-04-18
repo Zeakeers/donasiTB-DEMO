@@ -33,4 +33,20 @@ return [
         'amount_raised' => 'Rp 18.000.000',
         'days_left' => 2,
     ],
+    [
+        'id' => 5,
+        'title' => 'Bantuan Bencana Alam Tanah Longsor',
+        'image' => 'https://images.unsplash.com/photo-1542810634-71277d95dcbb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+        'progress_percentage' => 35,
+        'amount_raised' => 'Rp 10.500.000',
+        'days_left' => 18,
+    ],
+    [
+        'id' => 6,
+        'title' => 'Renovasi Panti Asuhan Harapan Kita',
+        'image' => 'https://images.unsplash.com/photo-1503676260728-1c00da094a0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+        'progress_percentage' => 60,
+        'amount_raised' => 'Rp 30.000.000',
+        'days_left' => 10,
+    ],
 ];
