@@ -4,7 +4,7 @@
         <!-- 1. Logo -->
         <div class="flex flex-col items-start shrink-0 w-[20%]">
             <img src="{{ asset('images/logo/Teman Baik Logo OK Horizontal White-01.png') }}" alt="Teman Baik Logo"
-                class="w-full max-w-[154px] h-auto object-contain -mt-6">
+                class="w-full max-w-[124px] h-auto object-contain">
         </div>
 
         <!-- 2. Kontak Kami -->
