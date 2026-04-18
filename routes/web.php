@@ -12,6 +12,11 @@ Route::get('/laporan', function () {
     return view('laporan.index', compact('laporans'));
 });
 
+Route::get('/campaign', function () {
+    $campaigns = require resource_path('dummy/campaign.php');
+    return view('campaign.index', compact('campaigns'));
+});
+
 Route::get('/laporan/{id}', function ($id) {
     $laporans = require resource_path('dummy/laporan.php');
     $laporan = collect($laporans)->firstWhere('id', (int)$id);
