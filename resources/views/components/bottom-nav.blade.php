@@ -9,7 +9,8 @@
 
 @php
     $isHome = request()->is('/');
-    $isLaporan = request()->is('laporan');
+    $isLaporan = request()->is('laporan*');
+    $isProfile = request()->is('profile*');
 @endphp
 
 <!-- Bottom Navigation -->
@@ -27,9 +28,10 @@
         <span
             class="text-[10px] {{ $isLaporan ? 'text-[#213F9A] font-bold border-b-2 border-[#213F9A] pb-0.5' : 'text-gray-400 font-medium' }}">Laporan</span>
     </a>
-    <a href="#" class="flex flex-col items-center p-2 transition-all duration-300">
+    <a href="{{ url('/profile') }}" class="flex flex-col items-center p-2 transition-all duration-300">
         <img src="{{ asset('images/Icon menu/Icon profil.webp') }}" alt="Profil"
-            class="w-6 h-6 mb-1 opacity-40 hover:opacity-100 transition-opacity">
-        <span class="text-[10px] text-gray-400 font-medium">Profil</span>
+            class="w-6 h-6 mb-1 {{ $isProfile ? 'opacity-100' : 'opacity-40 hover:opacity-100' }} transition-opacity">
+        <span
+            class="text-[10px] {{ $isProfile ? 'text-[#213F9A] font-bold border-b-2 border-[#213F9A] pb-0.5' : 'text-gray-400 font-medium' }}">Profil</span>
     </a>
 </nav>
