@@ -164,33 +164,42 @@
                 </div>
 
                 <!-- Pagination -->
-                <div class="mt-4 flex justify-center pb-2">
-                    <nav class="flex items-center gap-1.5">
-                        <a href="#"
-                            class="p-1.5 border border-gray-200 text-gray-400 rounded-lg hover:bg-blue-50 hover:text-[#02A6E0] hover:border-[#02A6E0] transition-colors">
-                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M15 19l-7-7 7-7"></path>
-                            </svg>
-                        </a>
-                        <a href="#"
-                            class="w-8 h-8 flex items-center justify-center bg-[#02A6E0] text-white font-medium rounded-lg text-sm shadow-sm transition-colors">1</a>
-                        <a href="#"
-                            class="w-8 h-8 flex items-center justify-center border border-gray-200 text-gray-600 font-medium rounded-lg text-sm hover:bg-blue-50 hover:text-[#02A6E0] hover:border-[#02A6E0] transition-colors">2</a>
-                        <a href="#"
-                            class="w-8 h-8 flex items-center justify-center border border-gray-200 text-gray-600 font-medium rounded-lg text-sm hover:bg-blue-50 hover:text-[#02A6E0] hover:border-[#02A6E0] transition-colors">3</a>
-                        <span class="px-1 text-gray-400 text-sm">...</span>
-                        <a href="#"
-                            class="w-8 h-8 flex items-center justify-center border border-gray-200 text-gray-600 font-medium rounded-lg text-sm hover:bg-blue-50 hover:text-[#02A6E0] hover:border-[#02A6E0] transition-colors">12</a>
-                        <a href="#"
-                            class="p-1.5 border border-gray-200 text-gray-400 rounded-lg hover:bg-blue-50 hover:text-[#02A6E0] hover:border-[#02A6E0] transition-colors">
-                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7">
-                                </path>
-                            </svg>
-                        </a>
-                    </nav>
-                </div>
+                @if ($laporans->hasPages())
+                    <div class="mt-4 flex justify-center pb-2">
+                        <nav class="flex items-center gap-1.5">
+                            {{-- Previous Page --}}
+                            @if ($laporans->onFirstPage())
+                                <span class="p-1.5 border border-gray-100 text-gray-300 rounded-lg cursor-not-allowed">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
+                                </span>
+                            @else
+                                <a href="{{ $laporans->previousPageUrl() }}" class="p-1.5 border border-gray-200 text-gray-400 rounded-lg hover:bg-blue-50 hover:text-[#02A6E0] hover:border-[#02A6E0] transition-colors">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
+                                </a>
+                            @endif
+
+                            {{-- Page Numbers --}}
+                            @foreach(range(1, $laporans->lastPage()) as $i)
+                                @if($i == $laporans->currentPage())
+                                    <span class="w-8 h-8 flex items-center justify-center bg-[#02A6E0] text-white font-medium rounded-lg text-sm shadow-sm transition-colors">{{ $i }}</span>
+                                @else
+                                    <a href="{{ $laporans->url($i) }}" class="w-8 h-8 flex items-center justify-center border border-gray-200 text-gray-600 font-medium rounded-lg text-sm hover:bg-blue-50 hover:text-[#02A6E0] hover:border-[#02A6E0] transition-colors">{{ $i }}</a>
+                                @endif
+                            @endforeach
+
+                            {{-- Next Page --}}
+                            @if ($laporans->hasMorePages())
+                                <a href="{{ $laporans->nextPageUrl() }}" class="p-1.5 border border-gray-200 text-gray-400 rounded-lg hover:bg-blue-50 hover:text-[#02A6E0] hover:border-[#02A6E0] transition-colors">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                                </a>
+                            @else
+                                <span class="p-1.5 border border-gray-100 text-gray-300 rounded-lg cursor-not-allowed">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                                </span>
+                            @endif
+                        </nav>
+                    </div>
+                @endif
 
             </section>
         </main>
