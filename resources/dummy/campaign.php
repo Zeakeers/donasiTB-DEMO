@@ -107,8 +107,17 @@ return [
         'progress_percentage' => 45,
         'amount_raised' => 'Rp 21.500.000',
         'days_left' => 12,
-        'category' => 'Lainnya',
+        'category' => 'Zakat',
     ],
+    [
+        'id' => 12,
+        'title' => 'Bantu sumur air',
+        'image' => 'https://images.unsplash.com/photo-1542810634-71277d95dcbb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+        'progress_percentage' => 45,
+        'amount_raised' => 'Rp 21.500.000',
+        'days_left' => 12,
+        'category' => 'Palestina',
+    ]
 
     // KURBAN: 0 Campaigns
     // Kurban sengaja dikosongkan untuk uji coba Empty State UI saat ikon kurban diklik
