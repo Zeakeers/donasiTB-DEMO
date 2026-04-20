@@ -107,9 +107,9 @@
                     <div
                         class="grid grid-cols-3 gap-y-6 gap-x-2 text-center text-[11px] text-[#213F9A] font-bold tracking-tight px-4">
                         <!-- Kurban -->
-                        <a href="#" class="flex flex-col items-center gap-2 group">
+                        <a href="/campaign?category=Kurban" class="flex flex-col items-center gap-2 group">
                             <div
-                                class="w-14 h-14 flex items-center justify-center bg-blue-50/40 rounded-2xl shadow-[0_2px_10px_rgba(33,63,154,0.04)] border border-blue-100/30 group-hover:scale-105 transition-transform duration-300">
+                                class="w-14 h-14 flex items-center justify-center bg-blue-100/50 rounded-2xl shadow-[0_2px_10px_rgba(33,63,154,0.04)] border border-blue-200/30 group-hover:scale-105 transition-transform duration-300">
                                 <img src="{{ asset('images/Icon menu/icon qurban.webp') }}" alt="Kurban"
                                     class="w-7 h-7 object-contain">
                             </div>
@@ -117,9 +117,9 @@
                         </a>
 
                         <!-- Palestina -->
-                        <a href="#" class="flex flex-col items-center gap-2 group">
+                        <a href="/campaign?category=Palestina" class="flex flex-col items-center gap-2 group">
                             <div
-                                class="w-14 h-14 flex items-center justify-center bg-blue-50/40 rounded-2xl shadow-[0_2px_10px_rgba(33,63,154,0.04)] border border-blue-100/30 group-hover:scale-105 transition-transform duration-300">
+                                class="w-14 h-14 flex items-center justify-center bg-blue-100/50 rounded-2xl shadow-[0_2px_10px_rgba(33,63,154,0.04)] border border-blue-200/30 group-hover:scale-105 transition-transform duration-300">
                                 <img src="{{ asset('images/Icon menu/icon donasi .webp') }}" alt="Palestina"
                                     class="w-7 h-7 object-contain">
                             </div>
@@ -127,9 +127,9 @@
                         </a>
 
                         <!-- Pendidikan -->
-                        <a href="#" class="flex flex-col items-center gap-2 group">
+                        <a href="/campaign?category=Pendidikan" class="flex flex-col items-center gap-2 group">
                             <div
-                                class="w-14 h-14 flex items-center justify-center bg-blue-50/40 rounded-2xl shadow-[0_2px_10px_rgba(33,63,154,0.04)] border border-blue-100/30 group-hover:scale-105 transition-transform duration-300">
+                                class="w-14 h-14 flex items-center justify-center bg-blue-100/50 rounded-2xl shadow-[0_2px_10px_rgba(33,63,154,0.04)] border border-blue-200/30 group-hover:scale-105 transition-transform duration-300">
                                 <img src="{{ asset('images/Icon menu/icon pendidikan.webp') }}" alt="Pendidikan"
                                     class="w-7 h-7 object-contain">
                             </div>
@@ -137,9 +137,9 @@
                         </a>
 
                         <!-- Kemanusiaan -->
-                        <a href="#" class="flex flex-col items-center gap-2 group">
+                        <a href="/campaign?category=Kemanusiaan" class="flex flex-col items-center gap-2 group">
                             <div
-                                class="w-14 h-14 flex items-center justify-center bg-blue-50/40 rounded-2xl shadow-[0_2px_10px_rgba(33,63,154,0.04)] border border-blue-100/30 group-hover:scale-105 transition-transform duration-300">
+                                class="w-14 h-14 flex items-center justify-center bg-blue-100/50 rounded-2xl shadow-[0_2px_10px_rgba(33,63,154,0.04)] border border-blue-200/30 group-hover:scale-105 transition-transform duration-300">
                                 <img src="{{ asset('images/Icon menu/icon sosial.webp') }}" alt="Kemanusiaan"
                                     class="w-7 h-7 object-contain">
                             </div>
@@ -147,9 +147,9 @@
                         </a>
 
                         <!-- Zakat -->
-                        <a href="#" class="flex flex-col items-center gap-2 group">
+                        <a href="/campaign?category=Zakat" class="flex flex-col items-center gap-2 group">
                             <div
-                                class="w-14 h-14 flex items-center justify-center bg-blue-50/40 rounded-2xl shadow-[0_2px_10px_rgba(33,63,154,0.04)] border border-blue-100/30 group-hover:scale-105 transition-transform duration-300">
+                                class="w-14 h-14 flex items-center justify-center bg-blue-100/50 rounded-2xl shadow-[0_2px_10px_rgba(33,63,154,0.04)] border border-blue-200/30 group-hover:scale-105 transition-transform duration-300">
                                 <img src="{{ asset('images/Icon menu/icon zakat.webp') }}" alt="Zakat"
                                     class="w-7 h-7 object-contain">
                             </div>
@@ -159,7 +159,7 @@
                         <!-- Lainnya -->
                         <a href="#" class="flex flex-col items-center gap-2 group">
                             <div
-                                class="w-14 h-14 flex items-center justify-center bg-blue-50/40 rounded-2xl shadow-[0_2px_10px_rgba(33,63,154,0.04)] border border-blue-100/30 group-hover:scale-105 transition-transform duration-300 text-[#213F9A]">
+                                class="w-14 h-14 flex items-center justify-center bg-blue-100/50 rounded-2xl shadow-[0_2px_10px_rgba(33,63,154,0.04)] border border-blue-200/30 group-hover:scale-105 transition-transform duration-300 text-[#213F9A]">
                                 <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"
                                     stroke-width="2.5">
                                     <path stroke-linecap="round" stroke-linejoin="round"
