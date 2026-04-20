@@ -56,10 +56,11 @@
         <div class="w-[20%]">
             <h4 class="font-bold mb-3 text-white text-[12px]">Navigasi Cepat</h4>
             <ul class="space-y-2 text-[10px] text-gray-300 font-medium">
-                <li><a href="#" class="hover:text-white transition-colors block">Beranda</a></li>
-                <li><a href="#" class="hover:text-white transition-colors block">Donasi</a></li>
-                <li><a href="#" class="hover:text-white transition-colors block">Berita</a></li>
-                <li><a href="#" class="hover:text-white transition-colors block">Tentang Kami</a></li>
+                <li><a href="{{ route('home') }}" class="hover:text-white transition-colors block">Beranda</a></li>
+                <li><a href="{{ route('campaign') }}" class="hover:text-white transition-colors block">Donasi</a></li>
+                <li><a href="{{ route('laporan') }}" class="hover:text-white transition-colors block">Laporan</a></li>
+                <li><a href="{{ route('profile') }}" class="hover:text-white transition-colors block">Tentang Kami</a>
+                </li>
             </ul>
         </div>
 
@@ -96,11 +97,6 @@
     <div class="mt-8 pt-4 border-t border-white/20 text-[8px] text-gray-400">
         <div class="flex flex-row justify-between items-center gap-3">
             <div class="font-medium text-[9px]">© 2026 TemanBaik. Semua hak dilindungi.</div>
-            <div class="flex gap-2">
-                <a href="#" class="hover:text-white transition-colors">Kebijakan Privasi</a>
-                <a href="#" class="hover:text-white transition-colors">Syarat & Ketentuan</a>
-                <a href="#" class="hover:text-white transition-colors">Peta Situs</a>
-            </div>
         </div>
     </div>
 </footer>
