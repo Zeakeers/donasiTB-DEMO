@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0">
+    <title>Profil - temanbaik.id</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.bunny.net">
+    <link href="https://fonts.bunny.net/css?family=inter:400,500,600,700" rel="stylesheet" />
+
+    @vite(['resources/css/app.css', 'resources/js/app.js'])
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800 antialiased">
+    <!-- Mobile Container -->
+    <div class="max-w-md mx-auto bg-white min-h-screen relative shadow-sm pb-24 pt-14">
+
+        <x-header />
+
+        <!-- Hero Section -->
+        <section class="bg-[#213F9A] text-white pt-6 pb-10 px-6 rounded-b-[40px] shadow-sm relative">
+
+            <!-- Guest Hero Content -->
+            <div id="guest-hero" class="flex flex-col items-center text-center">
+                <div
+                    class="w-[72px] h-[72px] bg-white/10 rounded-3xl flex items-center justify-center border border-white/20 mb-5">
+                    <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
+                    </svg>
+                </div>
+
+                <h2 class="text-xl font-bold mb-1 tracking-tight">Halo, <span class="text-[#02A6E0]">Teman Baik!</span>
+                </h2>
+                <p class="text-white/80 text-[13px] font-medium mb-6">Masuk untuk melihat riwayat kebaikanmu</p>
+
+                <div class="flex gap-3 w-full">
+                    <button id="login-btn"
+                        class="flex-1 bg-white text-[#213F9A] font-bold text-sm py-3 rounded-2xl hover:bg-gray-50 transition-colors">Login</button>
+                    <button
+                        class="flex-1 bg-[#02A6E0] text-white font-bold text-sm py-3 rounded-2xl hover:bg-[#0295c9] transition-colors">Daftar</button>
+                </div>
+            </div>
+
+            <!-- User Hero Content (Hidden by default) -->
+            <div id="user-hero" class="hidden flex flex-col items-center text-center">
+                <div class="relative mb-3">
+                    <div class="w-20 h-20 rounded-full border-2 border-white/30 overflow-hidden bg-white/10 p-1">
+                        <img src="https://ui-avatars.com/api/?name=Adi&background=02A6E0&color=fff&size=128"
+                            alt="Profile" class="w-full h-full rounded-full object-cover">
+                    </div>
+                    <div class="absolute bottom-1 right-1 w-5 h-5 bg-green-500 border-2 border-[#213F9A] rounded-full">
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <h2 class="text-xl font-bold mb-0.5 tracking-tight">Adi</h2>
+                    <p class="text-white/80 text-[13px] font-medium">adi.temanbaik@gmail.com</p>
+                </div>
+                <span
+                    class="px-3 py-1 bg-white/10 text-white rounded-full text-[10px] font-bold tracking-wider uppercase border border-white/20 mb-5">Pahlawan
+                    Kebaikan</span>
+
+                <div class="flex items-center justify-center gap-3 w-full">
+                    <button
+                        class="flex-1 flex items-center justify-center gap-1.5 bg-[#02A6E0] text-white font-bold text-sm py-2.5 rounded-xl hover:bg-[#0295c9] transition-colors">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6">
+                            </path>
+                        </svg>
+                        Dashboard
+                    </button>
+
+                    <button id="logout-btn"
+                        class="flex-1 flex items-center justify-center gap-1.5 bg-white/10 text-white border border-white/20 font-bold text-sm py-2.5 rounded-xl hover:bg-red-500/90 hover:border-red-400 transition-colors">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1">
+                            </path>
+                        </svg>
+                        Logout
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <main class="px-6 pt-8 space-y-8">
+
+            <!-- Visi & Misi Section -->
+            <div class="space-y-6">
+                <!-- Visi -->
+                <div>
+                    <h3 class="text-sm font-bold text-gray-400 uppercase tracking-widest mb-3">Visi</h3>
+                    <p class="text-gray-700 text-sm leading-relaxed font-medium">
+                        "Menjadi Lembaga Kebaikan Berbasis Digital yang Terdepan Dalam Memberdayakan Umat dan Menebarkan
+                        Maslahat Secara Berkelanjutan."
+                    </p>
+                </div>
+
+                <!-- Misi -->
+                <div>
+                    <h3 class="text-sm font-bold text-gray-400 uppercase tracking-widest mb-3">Misi</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-center gap-3">
+                            <div class="w-1.5 h-1.5 rounded-full bg-[#02A6E0]"></div>
+                            <span class="text-gray-700 text-sm font-medium">Memudahkan Donasi Digital</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <div class="w-1.5 h-1.5 rounded-full bg-[#02A6E0]"></div>
+                            <span class="text-gray-700 text-sm font-medium">Menyalurkan Bantuan yang Berdampak</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <div class="w-1.5 h-1.5 rounded-full bg-[#02A6E0]"></div>
+                            <span class="text-gray-700 text-sm font-medium">Bergerak Bersama Mitra & Relawan</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <div class="w-1.5 h-1.5 rounded-full bg-[#02A6E0]"></div>
+                            <span class="text-gray-700 text-sm font-medium">Menghadirkan Transparansi Real-Time</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <div class="w-1.5 h-1.5 rounded-full bg-[#02A6E0] mt-2"></div>
+                            <span class="text-gray-700 text-sm font-medium leading-relaxed">Melayani dengan Ruh
+                                Spiritual
+                                & Profesionalisme</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="border-gray-100">
+
+            <!-- Legalitas & Kemitraan -->
+            <div>
+                <h3 class="text-sm font-bold text-gray-400 uppercase tracking-widest mb-4">Legalitas & Kemitraan
+                    Kebaikan</h3>
+                <p class="text-xs text-gray-500 font-medium leading-relaxed mb-4">
+                    Dikelola oleh <b>Yayasan TEMAN JALAN KEBAIKAN</b>, lembaga sosial resmi yang patuh pada hukum RI.
+                </p>
+
+                <!-- Clean info block instead of heavy cards -->
+                <div class="bg-gray-50 rounded-2xl p-5 border border-gray-100 space-y-4">
+                    <div class="flex flex-col gap-1 pb-4 border-b border-gray-200/60">
+                        <span class="text-[10px] text-gray-500 font-bold uppercase tracking-wider">SK Kemenkumham
+                            RI</span>
+                        <span class="text-xs font-semibold text-gray-800">AHU-0003327.AH.01.04.Tahun 2024</span>
+                    </div>
+                    <div class="flex flex-col gap-1 pb-4 border-b border-gray-200/60">
+                        <span class="text-[10px] text-gray-500 font-bold uppercase tracking-wider">NPWP Yayasan</span>
+                        <span class="text-xs font-semibold text-gray-800">0080 7352 3660 3000</span>
+                    </div>
+                    <div class="flex flex-col gap-1 pb-4 border-b border-gray-200/60">
+                        <span class="text-[10px] text-gray-500 font-bold uppercase tracking-wider">Akta Pendirian (Nomor
+                            20)</span>
+                        <span class="text-xs font-semibold text-gray-800">Notaris: Nur Aini Putri Atmadja S.H.,
+                            M.Kn.</span>
+                    </div>
+
+                    <div class="flex justify-between items-center pt-1">
+                        <div class="flex flex-col gap-1">
+                            <span class="text-[10px] text-gray-500 font-bold uppercase tracking-wider">Izin LKS
+                                Dinsos</span>
+                            <span class="text-xs font-semibold text-[#213F9A]">400.9/6099/2025</span>
+                        </div>
+                        <div class="flex flex-col gap-1 text-right">
+                            <span class="text-[10px] text-gray-500 font-bold uppercase tracking-wider">Mitra Resmi
+                                ULZ</span>
+                            <span class="text-xs font-semibold text-[#02A6E0]">LAZ Taman Zakat</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="border-gray-100">
+
+            <!-- Lokasi Kami -->
+            <div>
+                <h3 class="text-sm font-bold text-gray-400 uppercase tracking-widest mb-4">Lokasi Kami</h3>
+
+                <div class="bg-gray-50 rounded-2xl p-2 border border-gray-100 space-y-3 shadow-sm">
+                    <div
+                        class="w-full aspect-[4/3] rounded-xl overflow-hidden relative border border-gray-200/50 bg-gray-200">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d247.3016566343039!2d112.64417926002686!3d-7.3733336892420756!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x86f01cb9256f58dd%3A0x5c166e1e3a4f597d!2sTemanBaik.ID%20Pusat!5e0!3m2!1sid!2sid!4v1776654499157!5m2!1sid!2sid"
+                            class="w-full h-full" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    <div class="flex items-start gap-3 px-2 pb-2">
+                        <div
+                            class="w-8 h-8 rounded-full bg-blue-50 text-[#02A6E0] flex items-center justify-center shrink-0 mt-0.5">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.243-4.243a8 8 0 1111.314 0z">
+                                </path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <p class="text-xs text-gray-800 font-bold mb-0.5 tracking-wide">Kantor Pusat TemanBaik.ID
+                            </p>
+                            <p class="text-[10px] text-gray-500 font-medium leading-relaxed">Sesuai jam operasional.
+                                Buka peta untuk melihat rute dari lokasi Anda.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Closing Section Minimalist -->
+            <div class="bg-blue-50/50 rounded-2xl p-6 text-center border border-blue-50 mb-8 mt-4">
+                <svg class="w-8 h-8 text-[#02A6E0]/60 mx-auto mb-3" fill="currentColor" viewBox="0 0 24 24">
+                    <path
+                        d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                </svg>
+                <h4 class="text-sm font-bold text-[#213F9A] mb-2 leading-tight">Kamu adalah Pahlawan Sesungguhnya</h4>
+                <p class="text-xs text-gray-500 font-medium leading-relaxed">
+                    Kami hanyalah jembatan. Kamulah pahlawan yang menjaga harapan tetap menyala.<br>
+                    Terima kasih telah menjadi <span class="text-[#02A6E0] font-semibold">Teman Baik</span> bagi sesama.
+                </p>
+            </div>
+
+        </main>
+        <x-footer />
+
+        <x-bottom-nav />
+
+    </div>
+
+    <!-- Script to simulate login toggle -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const guestHero = document.getElementById('guest-hero');
+            const userHero = document.getElementById('user-hero');
+            const loginBtn = document.getElementById('login-btn');
+            const logoutBtn = document.getElementById('logout-btn');
+
+            loginBtn.addEventListener('click', function () {
+                guestHero.classList.add('hidden');
+                userHero.classList.remove('hidden');
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+
+            logoutBtn.addEventListener('click', function () {
+                userHero.classList.add('hidden');
+                guestHero.classList.remove('hidden');
+            });
+        });
+    </script>
+</body>
+
+</html>
