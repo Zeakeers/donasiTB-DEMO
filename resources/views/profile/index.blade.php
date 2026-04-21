@@ -33,7 +33,7 @@
         <x-header />
 
         <!-- Hero Section -->
-        <section class="bg-[#213F9A] text-white pt-6 pb-10 px-6 rounded-b-[40px] shadow-sm relative">
+        <section class="bg-primary text-white pt-6 pb-10 px-6 rounded-b-[40px] shadow-sm relative">
 
             <!-- Guest Hero Content -->
             <div id="guest-hero" class="flex flex-col items-center text-center">
@@ -45,15 +45,15 @@
                     </svg>
                 </div>
 
-                <h2 class="text-xl font-bold mb-1 tracking-tight">Halo, <span class="text-[#02A6E0]">Teman Baik!</span>
+                <h2 class="text-xl font-bold mb-1 tracking-tight">Halo, <span class="text-secondary">Teman Baik!</span>
                 </h2>
                 <p class="text-white/80 text-[13px] font-medium mb-6">Masuk untuk melihat riwayat kebaikanmu</p>
 
                 <div class="flex gap-3 w-full">
                     <button id="login-btn"
-                        class="flex-1 bg-white text-[#213F9A] font-bold text-sm py-3 rounded-2xl hover:bg-gray-50 transition-colors">Login</button>
+                        class="flex-1 bg-white text-primary font-bold text-sm py-3 rounded-2xl hover:bg-gray-50 transition-colors">Login</button>
                     <button
-                        class="flex-1 bg-[#02A6E0] text-white font-bold text-sm py-3 rounded-2xl hover:bg-[#0295c9] transition-colors">Daftar</button>
+                        class="flex-1 bg-secondary text-white font-bold text-sm py-3 rounded-2xl hover:bg-secondary/90 transition-colors">Daftar</button>
                 </div>
             </div>
 
@@ -64,7 +64,7 @@
                         <img src="https://ui-avatars.com/api/?name=Adi&background=02A6E0&color=fff&size=128"
                             alt="Profile" class="w-full h-full rounded-full object-cover">
                     </div>
-                    <div class="absolute bottom-1 right-1 w-5 h-5 bg-green-500 border-2 border-[#213F9A] rounded-full">
+                    <div class="absolute bottom-1 right-1 w-5 h-5 bg-green-500 border-2 border-primary rounded-full">
                     </div>
                 </div>
                 <div class="mb-3">
@@ -77,7 +77,7 @@
 
                 <div class="flex items-center justify-center gap-3 w-full">
                     <button
-                        class="flex-1 flex items-center justify-center gap-1.5 bg-[#02A6E0] text-white font-bold text-sm py-2.5 rounded-xl hover:bg-[#0295c9] transition-colors">
+                        class="flex-1 flex items-center justify-center gap-1.5 bg-secondary text-white font-bold text-sm py-2.5 rounded-xl hover:bg-secondary/90 transition-colors">
                         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                 d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6">
@@ -117,23 +117,23 @@
                     <h3 class="text-sm font-bold text-gray-400 uppercase tracking-widest mb-3">Misi</h3>
                     <ul class="space-y-3">
                         <li class="flex items-center gap-3">
-                            <div class="w-1.5 h-1.5 rounded-full bg-[#02A6E0]"></div>
+                            <div class="w-1.5 h-1.5 rounded-full bg-secondary"></div>
                             <span class="text-gray-700 text-sm font-medium">Memudahkan Donasi Digital</span>
                         </li>
                         <li class="flex items-center gap-3">
-                            <div class="w-1.5 h-1.5 rounded-full bg-[#02A6E0]"></div>
+                            <div class="w-1.5 h-1.5 rounded-full bg-secondary"></div>
                             <span class="text-gray-700 text-sm font-medium">Menyalurkan Bantuan yang Berdampak</span>
                         </li>
                         <li class="flex items-center gap-3">
-                            <div class="w-1.5 h-1.5 rounded-full bg-[#02A6E0]"></div>
+                            <div class="w-1.5 h-1.5 rounded-full bg-secondary"></div>
                             <span class="text-gray-700 text-sm font-medium">Bergerak Bersama Mitra & Relawan</span>
                         </li>
                         <li class="flex items-center gap-3">
-                            <div class="w-1.5 h-1.5 rounded-full bg-[#02A6E0]"></div>
+                            <div class="w-1.5 h-1.5 rounded-full bg-secondary"></div>
                             <span class="text-gray-700 text-sm font-medium">Menghadirkan Transparansi Real-Time</span>
                         </li>
                         <li class="flex items-start gap-3">
-                            <div class="w-1.5 h-1.5 rounded-full bg-[#02A6E0] mt-2"></div>
+                            <div class="w-1.5 h-1.5 rounded-full bg-secondary mt-2"></div>
                             <span class="text-gray-700 text-sm font-medium leading-relaxed">Melayani dengan Ruh
                                 Spiritual
                                 & Profesionalisme</span>
@@ -174,12 +174,108 @@
                         <div class="flex flex-col gap-1">
                             <span class="text-[10px] text-gray-500 font-bold uppercase tracking-wider">Izin LKS
                                 Dinsos</span>
-                            <span class="text-xs font-semibold text-[#213F9A]">400.9/6099/2025</span>
+                            <span class="text-xs font-semibold text-primary">400.9/6099/2025</span>
                         </div>
                         <div class="flex flex-col gap-1 text-right">
                             <span class="text-[10px] text-gray-500 font-bold uppercase tracking-wider">Mitra Resmi
                                 ULZ</span>
-                            <span class="text-xs font-semibold text-[#02A6E0]">LAZ Taman Zakat</span>
+                            <span class="text-xs font-semibold text-secondary">LAZ Taman Zakat</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="border-gray-100">
+
+            <!-- FAQ Section -->
+            <div>
+                <div class="flex items-center gap-3 mb-4">
+                    <div class="w-10 h-10 rounded-xl bg-blue-50 flex items-center justify-center shrink-0">
+                        <svg class="w-5 h-5 text-secondary" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H8c0-2.21 1.79-4 4-4s4 1.79 4 4c0 .88-.36 1.68-.93 2.25z" />
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="text-sm font-bold text-gray-400 uppercase tracking-widest">FAQ Teman Baik</h3>
+                        <p class="text-[10px] text-gray-500 font-medium tracking-normal mt-0.5">Pertanyaan yang sering
+                            diajukan seputar Teman Baik.</p>
+                    </div>
+                </div>
+
+                <div class="space-y-3">
+                    <!-- FAQ 1 -->
+                    <div class="faq-item border border-gray-100 rounded-2xl overflow-hidden bg-white shadow-sm transition-all duration-300">
+                        <button class="w-full flex items-center justify-between p-4 text-left focus:outline-none" onclick="toggleFaq(this)">
+                            <span class="text-xs font-bold text-gray-700 pr-4">Apa itu TemanBaik.ID?</span>
+                            <svg class="w-4 h-4 text-gray-400 transition-transform duration-300 transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </button>
+                        <div class="faq-content hidden px-4 pb-4">
+                            <p class="text-[11px] leading-relaxed text-gray-500 font-medium">
+                                TemanBaik.ID adalah platform donasi digital yang fokus pada pemberdayaan umat dan penyaluran bantuan sosial secara transparan dan berkelanjutan.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 2 -->
+                    <div class="faq-item border border-gray-100 rounded-2xl overflow-hidden bg-white shadow-sm transition-all duration-300">
+                        <button class="w-full flex items-center justify-between p-4 text-left focus:outline-none" onclick="toggleFaq(this)">
+                            <span class="text-xs font-bold text-gray-700 pr-4">Apakah donasi di TemanBaik.ID aman dan terpercaya?</span>
+                            <svg class="w-4 h-4 text-gray-400 transition-transform duration-300 transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </button>
+                        <div class="faq-content hidden px-4 pb-4">
+                            <p class="text-[11px] leading-relaxed text-gray-500 font-medium">
+                                Ya, kami dikelola oleh Yayasan TEMAN JALAN KEBAIKAN dengan legalitas resmi dan bermitra dengan Lembaga Zakat resmi (LAZ Taman Zakat).
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 3 -->
+                    <div class="faq-item border border-gray-100 rounded-2xl overflow-hidden bg-white shadow-sm transition-all duration-300">
+                        <button class="w-full flex items-center justify-between p-4 text-left focus:outline-none" onclick="toggleFaq(this)">
+                            <span class="text-xs font-bold text-gray-700 pr-4">Bagaimana cara berdonasi di TemanBaik.ID?</span>
+                            <svg class="w-4 h-4 text-gray-400 transition-transform duration-300 transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </button>
+                        <div class="faq-content hidden px-4 pb-4">
+                            <p class="text-[11px] leading-relaxed text-gray-500 font-medium">
+                                Anda dapat memilih campaign yang ingin dibantu, klik tombol "Donasi Sekarang", dan pilih metode pembayaran yang tersedia.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 4 -->
+                    <div class="faq-item border border-gray-100 rounded-2xl overflow-hidden bg-white shadow-sm transition-all duration-300">
+                        <button class="w-full flex items-center justify-between p-4 text-left focus:outline-none" onclick="toggleFaq(this)">
+                            <span class="text-xs font-bold text-gray-700 pr-4">Ke mana dana donasi saya disalurkan?</span>
+                            <svg class="w-4 h-4 text-gray-400 transition-transform duration-300 transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </button>
+                        <div class="faq-content hidden px-4 pb-4">
+                            <p class="text-[11px] leading-relaxed text-gray-500 font-medium">
+                                Dana disalurkan kepada penerima manfaat sesuai dengan campaign yang Anda pilih, setelah dikurangi biaya operasional platform yang sangat minimal.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 5 -->
+                    <div class="faq-item border border-gray-100 rounded-2xl overflow-hidden bg-white shadow-sm transition-all duration-300">
+                        <button class="w-full flex items-center justify-between p-4 text-left focus:outline-none" onclick="toggleFaq(this)">
+                            <span class="text-xs font-bold text-gray-700 pr-4">Bagaimana jika saya ingin bertanya lebih lanjut?</span>
+                            <svg class="w-4 h-4 text-gray-400 transition-transform duration-300 transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </button>
+                        <div class="faq-content hidden px-4 pb-4">
+                            <p class="text-[11px] leading-relaxed text-gray-500 font-medium">
+                                Anda dapat menghubungi layanan pelanggan kami melalui WhatsApp yang tersedia di bagian bawah website atau melalui menu "Hubungi Kami".
+                            </p>
                         </div>
                     </div>
                 </div>
@@ -201,7 +297,7 @@
                     </div>
                     <div class="flex items-start gap-3 px-2 pb-2">
                         <div
-                            class="w-8 h-8 rounded-full bg-blue-50 text-[#02A6E0] flex items-center justify-center shrink-0 mt-0.5">
+                            class="w-8 h-8 rounded-full bg-blue-50 text-secondary flex items-center justify-center shrink-0 mt-0.5">
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                     d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.243-4.243a8 8 0 1111.314 0z">
@@ -222,14 +318,14 @@
 
             <!-- Closing Section Minimalist -->
             <div class="bg-blue-50/50 rounded-2xl p-6 text-center border border-blue-50 mb-8 mt-4">
-                <svg class="w-8 h-8 text-[#02A6E0]/60 mx-auto mb-3" fill="currentColor" viewBox="0 0 24 24">
+                <svg class="w-8 h-8 text-secondary/60 mx-auto mb-3" fill="currentColor" viewBox="0 0 24 24">
                     <path
                         d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
                 </svg>
-                <h4 class="text-sm font-bold text-[#213F9A] mb-2 leading-tight">Kamu adalah Pahlawan Sesungguhnya</h4>
+                <h4 class="text-sm font-bold text-primary mb-2 leading-tight">Kamu adalah Pahlawan Sesungguhnya</h4>
                 <p class="text-xs text-gray-500 font-medium leading-relaxed">
                     Kami hanyalah jembatan. Kamulah pahlawan yang menjaga harapan tetap menyala.<br>
-                    Terima kasih telah menjadi <span class="text-[#02A6E0] font-semibold">Teman Baik</span> bagi sesama.
+                    Terima kasih telah menjadi <span class="text-secondary font-semibold">Teman Baik</span> bagi sesama.
                 </p>
             </div>
 
@@ -259,6 +355,31 @@
                 guestHero.classList.remove('hidden');
             });
         });
+
+        function toggleFaqAtOnce(button) {
+             const content = button.nextElementSibling;
+             const icon = button.querySelector('svg');
+             const item = button.parentElement;
+             
+             // Close other FAQs
+             document.querySelectorAll('.faq-content').forEach(c => {
+                 if (c !== content) {
+                     c.classList.add('hidden');
+                     c.previousElementSibling.querySelector('svg').classList.remove('rotate-180');
+                     c.parentElement.classList.remove('border-secondary', 'ring-1', 'ring-secondary/20');
+                 }
+             });
+
+             // Toggle current FAQ
+             content.classList.toggle('hidden');
+             icon.classList.toggle('rotate-180');
+             item.classList.toggle('border-secondary');
+             item.classList.toggle('ring-1');
+             item.classList.toggle('ring-secondary/20');
+        }
+
+        // Renaming to match what I put in HTML
+        window.toggleFaq = toggleFaqAtOnce;
     </script>
 </body>
 
