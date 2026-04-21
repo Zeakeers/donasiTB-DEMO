@@ -12,18 +12,18 @@
         .content-body p { margin-bottom: 1rem; line-height: 1.6; color: #4B5563; font-size: 0.9rem; }
     </style>
 </head>
-<body class="antialiased text-gray-800 selection:bg-[#02A6E0] selection:text-white">
+<body class="antialiased text-gray-800 selection:bg-secondary selection:text-white">
 
     <div class="mobile-container">
         
         <!-- Header / Navigation Bar -->
         <header class="fixed top-0 z-50 bg-white shadow-sm border-b border-gray-100 pb-1" style="width: 100%; max-width: 480px; left: 50%; transform: translateX(-50%);">
             <div class="px-4 h-14 flex items-center justify-between">
-                <a href="/laporan" class="p-2 -ml-2 text-gray-600 hover:text-[#02A6E0] transition-colors rounded-full hover:bg-gray-50 flex items-center justify-center">
+                <a href="/laporan" class="p-2 -ml-2 text-gray-600 hover:text-secondary transition-colors rounded-full hover:bg-gray-50 flex items-center justify-center">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"></path></svg>
                 </a>
-                <h1 class="font-bold text-[#213F9A] text-sm text-center truncate flex-1 px-4">Detail Laporan</h1>
-                <button class="p-2 -mr-2 text-gray-600 hover:text-[#02A6E0] transition-colors rounded-full hover:bg-gray-50 flex items-center justify-center">
+                <h1 class="font-bold text-primary text-sm text-center truncate flex-1 px-4">Detail Laporan</h1>
+                <button class="p-2 -mr-2 text-gray-600 hover:text-secondary transition-colors rounded-full hover:bg-gray-50 flex items-center justify-center">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"></path></svg>
                 </button>
             </div>
@@ -34,7 +34,7 @@
             <img src="{{ $laporan['image'] }}" alt="{{ $laporan['title'] }}" class="w-full h-full object-cover">
             <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
             <div class="absolute bottom-4 left-4 right-4">
-                <span class="inline-block bg-[#02A6E0] text-white text-[10px] font-bold px-2.5 py-1 rounded-md mb-2 shadow-sm">{{ $laporan['category'] }}</span>
+                <span class="inline-block bg-secondary text-white text-[10px] font-bold px-2.5 py-1 rounded-md mb-2 shadow-sm">{{ $laporan['category'] }}</span>
                 <h2 class="text-white font-bold text-xl leading-tight text-shadow">{{ $laporan['title'] }}</h2>
             </div>
         </div>
@@ -42,7 +42,7 @@
         <!-- Meta Info -->
         <div class="px-5 py-4 border-b border-gray-100 flex items-center justify-between">
             <div class="flex items-center gap-2">
-                <div class="w-8 h-8 rounded-full bg-blue-100 flex items-center justify-center text-[#213F9A]">
+                <div class="w-8 h-8 rounded-full bg-blue-100 flex items-center justify-center text-primary">
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path></svg>
                 </div>
                 <div>
@@ -58,8 +58,8 @@
 
         <!-- Content Body -->
         <article class="p-5 font-medium content-body">
-            <h3 class="text-[#213F9A] font-bold text-lg mb-3">Ringkasan</h3>
-            <p class="font-semibold text-gray-800 text-[15px] italic mb-6 border-l-4 border-[#02A6E0] pl-3 bg-blue-50/50 py-2 rounded-r-lg">{{ $laporan['summary'] }}</p>
+            <h3 class="text-primary font-bold text-lg mb-3">Ringkasan</h3>
+            <p class="font-semibold text-gray-800 text-[15px] italic mb-6 border-l-4 border-secondary pl-3 bg-blue-50/50 py-2 rounded-r-lg">{{ $laporan['summary'] }}</p>
             
             {!! $laporan['content'] !!}
         </article>
@@ -68,7 +68,7 @@
         <div class="px-5 pb-6">
             <div class="flex flex-wrap gap-2">
                 @foreach($laporan['tags'] as $tag)
-                <span class="bg-gray-100 text-gray-600 hover:bg-[#02A6E0] hover:text-white transition-colors text-[11px] font-semibold px-3 py-1.5 rounded-full cursor-pointer">{{ $tag }}</span>
+                <span class="bg-gray-100 text-gray-600 hover:bg-secondary hover:text-white transition-colors text-[11px] font-semibold px-3 py-1.5 rounded-full cursor-pointer">{{ $tag }}</span>
                 @endforeach
             </div>
         </div>
@@ -79,8 +79,8 @@
         @if(count($related) > 0)
         <section class="p-5 pt-6 bg-white">
             <div class="flex justify-between items-center mb-4">
-                <h3 class="font-bold text-[#213F9A] text-base">Baca Berita Lainnya</h3>
-                <a href="/laporan" class="text-xs font-semibold text-[#02A6E0] hover:text-[#213F9A]">Lihat Semua</a>
+                <h3 class="font-bold text-primary text-base">Baca Berita Lainnya</h3>
+                <a href="/laporan" class="text-xs font-semibold text-secondary hover:text-primary">Lihat Semua</a>
             </div>
 
             <div class="grid grid-cols-2 gap-3 auto-rows-fr">
