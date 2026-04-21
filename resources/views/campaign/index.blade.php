@@ -33,12 +33,12 @@
             class="fixed top-0 inset-x-0 w-full max-w-md mx-auto z-50 bg-white shadow-sm border-b border-gray-100 pb-1">
             <div class="px-4 h-14 flex items-center gap-4">
                 <a href="/"
-                    class="p-2 -ml-2 text-gray-600 hover:text-[#02A6E0] transition-colors rounded-full hover:bg-gray-50 flex items-center justify-center">
+                    class="p-2 -ml-2 text-gray-600 hover:text-secondary transition-colors rounded-full hover:bg-gray-50 flex items-center justify-center">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"></path>
                     </svg>
                 </a>
-                <h1 class="font-bold text-[#213F9A] text-sm text-center">
+                <h1 class="font-bold text-primary text-sm text-center">
                     {{ request('category') ? request('category') : 'Semua Campaign' }}
                 </h1>
             </div>
@@ -54,14 +54,14 @@
                     </svg>
                 </div>
                 <input type="text" placeholder="Cari penggalangan dana..."
-                    class="bg-gray-50 border border-gray-200 text-gray-800 text-xs font-medium rounded-xl focus:ring-1 focus:ring-[#02A6E0] focus:border-[#02A6E0] block w-full pl-10 py-3 transition-colors placeholder-gray-400 outline-none shadow-sm">
+                    class="bg-gray-50 border border-gray-200 text-gray-800 text-xs font-medium rounded-xl focus:ring-1 focus:ring-secondary focus:border-secondary block w-full pl-10 py-3 transition-colors placeholder-gray-400 outline-none shadow-sm">
             </div>
 
             <!-- Filter & Sort -->
             <div class="flex items-center justify-between mb-4 mt-2">
                 <div class="flex gap-2">
                     <button id="btn-filter"
-                        class="flex items-center gap-1.5 px-3 py-1.5 border rounded-lg border-[#02A6E0] text-[#02A6E0] text-[11px] font-semibold hover:bg-blue-50 transition-colors">
+                        class="flex items-center gap-1.5 px-3 py-1.5 border rounded-lg border-secondary text-secondary text-[11px] font-semibold hover:bg-blue-50 transition-colors">
                         <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
                             <path stroke-linecap="round" stroke-linejoin="round"
                                 d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z">
@@ -70,7 +70,7 @@
                         Filter
                     </button>
                     <button id="btn-sort"
-                        class="flex items-center gap-1.5 px-3 py-1.5 border rounded-lg border-[#02A6E0] text-[#02A6E0] text-[11px] font-semibold hover:bg-blue-50 transition-colors">
+                        class="flex items-center gap-1.5 px-3 py-1.5 border rounded-lg border-secondary text-secondary text-[11px] font-semibold hover:bg-blue-50 transition-colors">
                         <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path>
                         </svg>
@@ -79,7 +79,7 @@
                 </div>
                 <!-- Saklar Layout -->
                 <button id="toggle-layout-btn"
-                    class="p-1.5 border rounded-lg border-[#02A6E0] text-[#02A6E0] hover:bg-blue-50 transition-colors">
+                    class="p-1.5 border rounded-lg border-secondary text-secondary hover:bg-blue-50 transition-colors">
                     <!-- Default grid-cols-2 jadi icon switch ke List ditampilin -->
                     <svg id="layout-icon" class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"
                         stroke-width="2">
@@ -105,12 +105,12 @@
                             </h3>
                             <div class="mt-auto pt-2 text-wrapper-bottom">
                                 <div class="w-full bg-gray-200 rounded-full h-1.5 mb-1.5">
-                                    <div class="bg-[#02A6E0] h-1.5 rounded-full"
+                                    <div class="bg-secondary h-1.5 rounded-full"
                                         style="width: {{ $campaign['progress_percentage'] }}%"></div>
                                 </div>
                                 <div class="flex justify-between items-end">
                                     <span
-                                        class="font-bold text-[#213F9A] text-[11px] campaign-price">{{ $campaign['amount_raised'] }}</span>
+                                        class="font-bold text-primary text-[11px] campaign-price">{{ $campaign['amount_raised'] }}</span>
                                     <span class="text-gray-400 text-[9px] font-medium">{{ $campaign['days_left'] }} Hari
                                         lagi</span>
                                 </div>
@@ -119,7 +119,7 @@
                     </div>
                 @empty
                     <div class="col-span-2 flex flex-col items-center justify-center py-12 px-4 text-center">
-                        <div class="w-16 h-16 bg-blue-50 text-[#02A6E0] rounded-full flex items-center justify-center mb-4">
+                        <div class="w-16 h-16 bg-blue-50 text-secondary rounded-full flex items-center justify-center mb-4">
                             <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                     d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
@@ -129,7 +129,7 @@
                         <p class="text-[11px] text-gray-500 mb-6 leading-relaxed">Maaf, belum ada data untuk pencarian atau
                             kategori ini. Yuk berdonasi di campaign lain!</p>
                         <a href="/campaign"
-                            class="bg-[#02A6E0] hover:bg-[#213F9A] transition-colors text-white text-xs font-bold py-2.5 px-6 rounded-xl shadow-sm border border-[#02A6E0]">
+                            class="bg-secondary hover:bg-primary transition-colors text-white text-xs font-bold py-2.5 px-6 rounded-xl shadow-sm border border-secondary">
                             Lihat Semua Campaign
                         </a>
                     </div>
@@ -146,7 +146,7 @@
                                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
                             </span>
                         @else
-                            <a href="{{ $campaigns->previousPageUrl() }}" class="p-1.5 border border-gray-200 text-gray-400 rounded-lg hover:bg-blue-50 hover:text-[#02A6E0] hover:border-[#02A6E0] transition-colors">
+                            <a href="{{ $campaigns->previousPageUrl() }}" class="p-1.5 border border-gray-200 text-gray-400 rounded-lg hover:bg-blue-50 hover:text-secondary hover:border-secondary transition-colors">
                                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
                             </a>
                         @endif
@@ -154,15 +154,15 @@
                         {{-- Page Numbers --}}
                         @foreach(range(1, $campaigns->lastPage()) as $i)
                             @if($i == $campaigns->currentPage())
-                                <span class="w-8 h-8 flex items-center justify-center bg-[#02A6E0] text-white font-medium rounded-lg text-sm shadow-sm transition-colors">{{ $i }}</span>
+                                <span class="w-8 h-8 flex items-center justify-center bg-secondary text-white font-medium rounded-lg text-sm shadow-sm transition-colors">{{ $i }}</span>
                             @else
-                                <a href="{{ $campaigns->url($i) }}" class="w-8 h-8 flex items-center justify-center border border-gray-200 text-gray-600 font-medium rounded-lg text-sm hover:bg-blue-50 hover:text-[#02A6E0] hover:border-[#02A6E0] transition-colors">{{ $i }}</a>
+                                <a href="{{ $campaigns->url($i) }}" class="w-8 h-8 flex items-center justify-center border border-gray-200 text-gray-600 font-medium rounded-lg text-sm hover:bg-blue-50 hover:text-secondary hover:border-secondary transition-colors">{{ $i }}</a>
                             @endif
                         @endforeach
 
                         {{-- Next Page --}}
                         @if ($campaigns->hasMorePages())
-                            <a href="{{ $campaigns->nextPageUrl() }}" class="p-1.5 border border-gray-200 text-gray-400 rounded-lg hover:bg-blue-50 hover:text-[#02A6E0] hover:border-[#02A6E0] transition-colors">
+                            <a href="{{ $campaigns->nextPageUrl() }}" class="p-1.5 border border-gray-200 text-gray-400 rounded-lg hover:bg-blue-50 hover:text-secondary hover:border-secondary transition-colors">
                                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
                             </a>
                         @else
@@ -191,9 +191,9 @@
 
             <!-- Header -->
             <div class="px-5 pb-3 border-b border-gray-100 flex justify-between items-center mt-2">
-                <h3 id="sheet-title" class="font-bold text-[#213F9A] text-lg">Menu</h3>
+                <h3 id="sheet-title" class="font-bold text-primary text-lg">Menu</h3>
                 <button id="close-sheet-btn"
-                    class="text-gray-400 hover:text-[#02A6E0] p-1 bg-gray-50 rounded-full transition-colors">
+                    class="text-gray-400 hover:text-secondary p-1 bg-gray-50 rounded-full transition-colors">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12">
                         </path>
@@ -227,33 +227,33 @@
                     <div>
                         <h4 class="font-bold text-sm mb-3 text-gray-700">Kategori Program</h4>
                         <div class="flex flex-wrap gap-2">
-                            <button class="px-4 py-2 border border-[#02A6E0] bg-blue-50 text-[#02A6E0] rounded-full text-xs font-semibold scale-95 hover:scale-100 transition-transform">Semua</button>
-                            <button class="px-4 py-2 border border-gray-200 text-gray-600 rounded-full text-xs hover:border-[#02A6E0] hover:text-[#02A6E0] transition-colors">Kurban</button>
-                            <button class="px-4 py-2 border border-gray-200 text-gray-600 rounded-full text-xs hover:border-[#02A6E0] hover:text-[#02A6E0] transition-colors">Zakat</button>
-                            <button class="px-4 py-2 border border-gray-200 text-gray-600 rounded-full text-xs hover:border-[#02A6E0] hover:text-[#02A6E0] transition-colors">Kemanusiaan</button>
-                            <button class="px-4 py-2 border border-gray-200 text-gray-600 rounded-full text-xs hover:border-[#02A6E0] hover:text-[#02A6E0] transition-colors">Pendidikan</button>
+                            <button class="px-4 py-2 border border-secondary bg-blue-50 text-secondary rounded-full text-xs font-semibold scale-95 hover:scale-100 transition-transform">Semua</button>
+                            <button class="px-4 py-2 border border-gray-200 text-gray-600 rounded-full text-xs hover:border-secondary hover:text-secondary transition-colors">Kurban</button>
+                            <button class="px-4 py-2 border border-gray-200 text-gray-600 rounded-full text-xs hover:border-secondary hover:text-secondary transition-colors">Zakat</button>
+                            <button class="px-4 py-2 border border-gray-200 text-gray-600 rounded-full text-xs hover:border-secondary hover:text-secondary transition-colors">Kemanusiaan</button>
+                            <button class="px-4 py-2 border border-gray-200 text-gray-600 rounded-full text-xs hover:border-secondary hover:text-secondary transition-colors">Pendidikan</button>
                         </div>
                     </div>
-                    <button class="w-full bg-[#02A6E0] text-white font-bold py-3.5 rounded-xl shadow mt-6 hover:bg-[#213F9A] transition-colors" onclick="closeSheet()">Terapkan Filter</button>
+                    <button class="w-full bg-secondary text-white font-bold py-3.5 rounded-xl shadow mt-6 hover:bg-primary transition-colors" onclick="closeSheet()">Terapkan Filter</button>
                 </div>
             `;
 
             const sortHtml = `
                 <div class="space-y-3">
-                    <label class="flex items-center justify-between p-4 border border-[#02A6E0] bg-blue-50/50 rounded-xl cursor-pointer transition-colors shadow-sm">
-                        <span class="font-semibold text-sm text-[#213F9A]">Terbaru</span>
-                        <input type="radio" name="sort" checked class="w-4 h-4 text-[#02A6E0] focus:ring-[#02A6E0]">
+                    <label class="flex items-center justify-between p-4 border border-secondary bg-blue-50/50 rounded-xl cursor-pointer transition-colors shadow-sm">
+                        <span class="font-semibold text-sm text-primary">Terbaru</span>
+                        <input type="radio" name="sort" checked class="w-4 h-4 text-secondary focus:ring-secondary">
                     </label>
-                    <label class="flex items-center justify-between p-4 border border-gray-100 bg-white rounded-xl cursor-pointer hover:border-[#02A6E0] hover:bg-blue-50/30 transition-colors">
+                    <label class="flex items-center justify-between p-4 border border-gray-100 bg-white rounded-xl cursor-pointer hover:border-secondary hover:bg-blue-50/30 transition-colors">
                         <span class="font-medium text-sm text-gray-700">Paling Mendesak</span>
-                        <input type="radio" name="sort" class="w-4 h-4 text-[#02A6E0] focus:ring-[#02A6E0]">
+                        <input type="radio" name="sort" class="w-4 h-4 text-secondary focus:ring-secondary">
                     </label>
-                    <label class="flex items-center justify-between p-4 border border-gray-100 bg-white rounded-xl cursor-pointer hover:border-[#02A6E0] hover:bg-blue-50/30 transition-colors">
+                    <label class="flex items-center justify-between p-4 border border-gray-100 bg-white rounded-xl cursor-pointer hover:border-secondary hover:bg-blue-50/30 transition-colors">
                         <span class="font-medium text-sm text-gray-700">Sisa Waktu Sedikit</span>
-                        <input type="radio" name="sort" class="w-4 h-4 text-[#02A6E0] focus:ring-[#02A6E0]">
+                        <input type="radio" name="sort" class="w-4 h-4 text-secondary focus:ring-secondary">
                     </label>
                 </div>
-                <button class="w-full bg-[#02A6E0] text-white font-bold py-3.5 rounded-xl shadow mt-6 hover:bg-[#213F9A] transition-colors" onclick="closeSheet()">Terapkan Urutan</button>
+                <button class="w-full bg-secondary text-white font-bold py-3.5 rounded-xl shadow mt-6 hover:bg-primary transition-colors" onclick="closeSheet()">Terapkan Urutan</button>
             `;
 
             function openSheet(title, html) {
