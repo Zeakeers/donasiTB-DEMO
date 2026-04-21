@@ -20,18 +20,18 @@
         <img src="{{ asset('images/Icon menu/Icon beranda.webp') }}" alt="Home"
             class="w-6 h-6 mb-1 {{ $isHome ? 'opacity-100' : 'opacity-40 hover:opacity-100' }} transition-opacity">
         <span
-            class="text-[10px] {{ $isHome ? 'text-[#213F9A] font-bold border-b-2 border-[#213F9A] pb-0.5' : 'text-gray-400 font-medium' }}">Home</span>
+            class="text-[10px] {{ $isHome ? 'text-primary font-bold border-b-2 border-primary pb-0.5' : 'text-gray-400 font-medium' }}">Home</span>
     </a>
     <a href="{{ url('/laporan') }}" class="flex flex-col items-center p-2 transition-all duration-300">
         <img src="{{ asset('images/Icon menu/Icon program.webp') }}" alt="Program"
             class="w-6 h-6 mb-1 {{ $isLaporan ? 'opacity-100' : 'opacity-40 hover:opacity-100' }} transition-opacity">
         <span
-            class="text-[10px] {{ $isLaporan ? 'text-[#213F9A] font-bold border-b-2 border-[#213F9A] pb-0.5' : 'text-gray-400 font-medium' }}">Laporan</span>
+            class="text-[10px] {{ $isLaporan ? 'text-primary font-bold border-b-2 border-primary pb-0.5' : 'text-gray-400 font-medium' }}">Laporan</span>
     </a>
     <a href="{{ url('/profile') }}" class="flex flex-col items-center p-2 transition-all duration-300">
         <img src="{{ asset('images/Icon menu/Icon profil.webp') }}" alt="Profil"
             class="w-6 h-6 mb-1 {{ $isProfile ? 'opacity-100' : 'opacity-40 hover:opacity-100' }} transition-opacity">
         <span
-            class="text-[10px] {{ $isProfile ? 'text-[#213F9A] font-bold border-b-2 border-[#213F9A] pb-0.5' : 'text-gray-400 font-medium' }}">Profil</span>
+            class="text-[10px] {{ $isProfile ? 'text-primary font-bold border-b-2 border-primary pb-0.5' : 'text-gray-400 font-medium' }}">Profil</span>
     </a>
 </nav>
