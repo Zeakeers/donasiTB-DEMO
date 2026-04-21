@@ -28,7 +28,7 @@
 
 <body class="bg-gray-50 text-gray-800 antialiased">
     <!-- Mobile Container -->
-    <div class="max-w-md mx-auto bg-white min-h-screen relative shadow-sm pb-24 pt-14">
+    <div class="max-w-md mx-auto bg-white min-h-screen relative shadow-sm pb-20 pt-14">
 
         <x-header />
 
@@ -205,76 +205,105 @@
 
                 <div class="space-y-3">
                     <!-- FAQ 1 -->
-                    <div class="faq-item border border-gray-100 rounded-2xl overflow-hidden bg-white shadow-sm transition-all duration-300">
-                        <button class="w-full flex items-center justify-between p-4 text-left focus:outline-none" onclick="toggleFaq(this)">
+                    <div
+                        class="faq-item border border-gray-100 rounded-2xl overflow-hidden bg-white shadow-sm transition-all duration-300">
+                        <button class="w-full flex items-center justify-between p-4 text-left focus:outline-none"
+                            onclick="toggleFaq(this)">
                             <span class="text-xs font-bold text-gray-700 pr-4">Apa itu TemanBaik.ID?</span>
-                            <svg class="w-4 h-4 text-gray-400 transition-transform duration-300 transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            <svg class="w-4 h-4 text-gray-400 transition-transform duration-300 transform" fill="none"
+                                stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7"></path>
                             </svg>
                         </button>
                         <div class="faq-content hidden px-4 pb-4">
                             <p class="text-[11px] leading-relaxed text-gray-500 font-medium">
-                                TemanBaik.ID adalah platform donasi digital yang fokus pada pemberdayaan umat dan penyaluran bantuan sosial secara transparan dan berkelanjutan.
+                                TemanBaik.ID adalah platform donasi digital yang fokus pada pemberdayaan umat dan
+                                penyaluran bantuan sosial secara transparan dan berkelanjutan.
                             </p>
                         </div>
                     </div>
 
                     <!-- FAQ 2 -->
-                    <div class="faq-item border border-gray-100 rounded-2xl overflow-hidden bg-white shadow-sm transition-all duration-300">
-                        <button class="w-full flex items-center justify-between p-4 text-left focus:outline-none" onclick="toggleFaq(this)">
-                            <span class="text-xs font-bold text-gray-700 pr-4">Apakah donasi di TemanBaik.ID aman dan terpercaya?</span>
-                            <svg class="w-4 h-4 text-gray-400 transition-transform duration-300 transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    <div
+                        class="faq-item border border-gray-100 rounded-2xl overflow-hidden bg-white shadow-sm transition-all duration-300">
+                        <button class="w-full flex items-center justify-between p-4 text-left focus:outline-none"
+                            onclick="toggleFaq(this)">
+                            <span class="text-xs font-bold text-gray-700 pr-4">Apakah donasi di TemanBaik.ID aman dan
+                                terpercaya?</span>
+                            <svg class="w-4 h-4 text-gray-400 transition-transform duration-300 transform" fill="none"
+                                stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7"></path>
                             </svg>
                         </button>
                         <div class="faq-content hidden px-4 pb-4">
                             <p class="text-[11px] leading-relaxed text-gray-500 font-medium">
-                                Ya, kami dikelola oleh Yayasan TEMAN JALAN KEBAIKAN dengan legalitas resmi dan bermitra dengan Lembaga Zakat resmi (LAZ Taman Zakat).
+                                Ya, kami dikelola oleh Yayasan TEMAN JALAN KEBAIKAN dengan legalitas resmi dan bermitra
+                                dengan Lembaga Zakat resmi (LAZ Taman Zakat).
                             </p>
                         </div>
                     </div>
 
                     <!-- FAQ 3 -->
-                    <div class="faq-item border border-gray-100 rounded-2xl overflow-hidden bg-white shadow-sm transition-all duration-300">
-                        <button class="w-full flex items-center justify-between p-4 text-left focus:outline-none" onclick="toggleFaq(this)">
-                            <span class="text-xs font-bold text-gray-700 pr-4">Bagaimana cara berdonasi di TemanBaik.ID?</span>
-                            <svg class="w-4 h-4 text-gray-400 transition-transform duration-300 transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    <div
+                        class="faq-item border border-gray-100 rounded-2xl overflow-hidden bg-white shadow-sm transition-all duration-300">
+                        <button class="w-full flex items-center justify-between p-4 text-left focus:outline-none"
+                            onclick="toggleFaq(this)">
+                            <span class="text-xs font-bold text-gray-700 pr-4">Bagaimana cara berdonasi di
+                                TemanBaik.ID?</span>
+                            <svg class="w-4 h-4 text-gray-400 transition-transform duration-300 transform" fill="none"
+                                stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7"></path>
                             </svg>
                         </button>
                         <div class="faq-content hidden px-4 pb-4">
                             <p class="text-[11px] leading-relaxed text-gray-500 font-medium">
-                                Anda dapat memilih campaign yang ingin dibantu, klik tombol "Donasi Sekarang", dan pilih metode pembayaran yang tersedia.
+                                Anda dapat memilih campaign yang ingin dibantu, klik tombol "Donasi Sekarang", dan pilih
+                                metode pembayaran yang tersedia.
                             </p>
                         </div>
                     </div>
 
                     <!-- FAQ 4 -->
-                    <div class="faq-item border border-gray-100 rounded-2xl overflow-hidden bg-white shadow-sm transition-all duration-300">
-                        <button class="w-full flex items-center justify-between p-4 text-left focus:outline-none" onclick="toggleFaq(this)">
-                            <span class="text-xs font-bold text-gray-700 pr-4">Ke mana dana donasi saya disalurkan?</span>
-                            <svg class="w-4 h-4 text-gray-400 transition-transform duration-300 transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    <div
+                        class="faq-item border border-gray-100 rounded-2xl overflow-hidden bg-white shadow-sm transition-all duration-300">
+                        <button class="w-full flex items-center justify-between p-4 text-left focus:outline-none"
+                            onclick="toggleFaq(this)">
+                            <span class="text-xs font-bold text-gray-700 pr-4">Ke mana dana donasi saya
+                                disalurkan?</span>
+                            <svg class="w-4 h-4 text-gray-400 transition-transform duration-300 transform" fill="none"
+                                stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7"></path>
                             </svg>
                         </button>
                         <div class="faq-content hidden px-4 pb-4">
                             <p class="text-[11px] leading-relaxed text-gray-500 font-medium">
-                                Dana disalurkan kepada penerima manfaat sesuai dengan campaign yang Anda pilih, setelah dikurangi biaya operasional platform yang sangat minimal.
+                                Dana disalurkan kepada penerima manfaat sesuai dengan campaign yang Anda pilih, setelah
+                                dikurangi biaya operasional platform yang sangat minimal.
                             </p>
                         </div>
                     </div>
 
                     <!-- FAQ 5 -->
-                    <div class="faq-item border border-gray-100 rounded-2xl overflow-hidden bg-white shadow-sm transition-all duration-300">
-                        <button class="w-full flex items-center justify-between p-4 text-left focus:outline-none" onclick="toggleFaq(this)">
-                            <span class="text-xs font-bold text-gray-700 pr-4">Bagaimana jika saya ingin bertanya lebih lanjut?</span>
-                            <svg class="w-4 h-4 text-gray-400 transition-transform duration-300 transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    <div
+                        class="faq-item border border-gray-100 rounded-2xl overflow-hidden bg-white shadow-sm transition-all duration-300">
+                        <button class="w-full flex items-center justify-between p-4 text-left focus:outline-none"
+                            onclick="toggleFaq(this)">
+                            <span class="text-xs font-bold text-gray-700 pr-4">Bagaimana jika saya ingin bertanya lebih
+                                lanjut?</span>
+                            <svg class="w-4 h-4 text-gray-400 transition-transform duration-300 transform" fill="none"
+                                stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7"></path>
                             </svg>
                         </button>
                         <div class="faq-content hidden px-4 pb-4">
                             <p class="text-[11px] leading-relaxed text-gray-500 font-medium">
-                                Anda dapat menghubungi layanan pelanggan kami melalui WhatsApp yang tersedia di bagian bawah website atau melalui menu "Hubungi Kami".
+                                Anda dapat menghubungi layanan pelanggan kami melalui WhatsApp yang tersedia di bagian
+                                bawah website atau melalui menu "Hubungi Kami".
                             </p>
                         </div>
                     </div>
@@ -357,25 +386,25 @@
         });
 
         function toggleFaqAtOnce(button) {
-             const content = button.nextElementSibling;
-             const icon = button.querySelector('svg');
-             const item = button.parentElement;
-             
-             // Close other FAQs
-             document.querySelectorAll('.faq-content').forEach(c => {
-                 if (c !== content) {
-                     c.classList.add('hidden');
-                     c.previousElementSibling.querySelector('svg').classList.remove('rotate-180');
-                     c.parentElement.classList.remove('border-secondary', 'ring-1', 'ring-secondary/20');
-                 }
-             });
+            const content = button.nextElementSibling;
+            const icon = button.querySelector('svg');
+            const item = button.parentElement;
 
-             // Toggle current FAQ
-             content.classList.toggle('hidden');
-             icon.classList.toggle('rotate-180');
-             item.classList.toggle('border-secondary');
-             item.classList.toggle('ring-1');
-             item.classList.toggle('ring-secondary/20');
+            // Close other FAQs
+            document.querySelectorAll('.faq-content').forEach(c => {
+                if (c !== content) {
+                    c.classList.add('hidden');
+                    c.previousElementSibling.querySelector('svg').classList.remove('rotate-180');
+                    c.parentElement.classList.remove('border-secondary', 'ring-1', 'ring-secondary/20');
+                }
+            });
+
+            // Toggle current FAQ
+            content.classList.toggle('hidden');
+            icon.classList.toggle('rotate-180');
+            item.classList.toggle('border-secondary');
+            item.classList.toggle('ring-1');
+            item.classList.toggle('ring-secondary/20');
         }
 
         // Renaming to match what I put in HTML
