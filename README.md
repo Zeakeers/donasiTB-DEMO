@@ -85,5 +85,5 @@ Gunakan utility class seperti `bg-primary`, `text-secondary`, `border-primary`, 
 
 ---
 
-Dikelola oleh **Yayasan TEMAN JALAN KEBAIKAN**.
+Dikelola oleh **Yayasan TEMAN BAIK**.
 "Menjadi Lembaga Kebaikan Berbasis Digital yang Terdepan Dalam Memberdayakan Umat."
