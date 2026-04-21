@@ -66,14 +66,14 @@
 
                     <!-- Label Headline -->
                     <div class="absolute top-3 left-3 z-20">
-                        <span class="bg-white text-[#02A6E0] text-xs font-bold px-3 py-1 rounded-full shadow-sm">
+                        <span class="bg-white text-secondary text-xs font-bold px-3 py-1 rounded-full shadow-sm">
                             Headline
                         </span>
                     </div>
 
                     <!-- Navigation Arrows -->
                     <button
-                        class="absolute left-2 top-1/2 -translate-y-1/2 z-20 w-8 h-8 bg-white rounded-full flex items-center justify-center shadow-md text-[#02A6E0] transition-colors hover:bg-blue-50"
+                        class="absolute left-2 top-1/2 -translate-y-1/2 z-20 w-8 h-8 bg-white rounded-full flex items-center justify-center shadow-md text-secondary transition-colors hover:bg-blue-50"
                         id="prev-banner">
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7">
@@ -81,7 +81,7 @@
                         </svg>
                     </button>
                     <button
-                        class="absolute right-2 top-1/2 -translate-y-1/2 z-20 w-8 h-8 bg-white rounded-full flex items-center justify-center shadow-md text-[#02A6E0] transition-colors hover:bg-blue-50"
+                        class="absolute right-2 top-1/2 -translate-y-1/2 z-20 w-8 h-8 bg-white rounded-full flex items-center justify-center shadow-md text-secondary transition-colors hover:bg-blue-50"
                         id="next-banner">
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7">
@@ -99,7 +99,7 @@
                 <!-- Headline Text -->
                 <div class="w-full">
                     <h2 id="headline-text"
-                        class="text-[#213F9A] font-bold text-lg leading-tight transition-opacity duration-300">
+                        class="text-primary font-bold text-lg leading-tight transition-opacity duration-300">
                         Lorem ipsum dolor sit amet, consectetur adipiscing elit
                     </h2>
                 </div>
@@ -111,7 +111,7 @@
                 <div class="flex items-center justify-between mb-4">
                     <div class="flex gap-2">
                         <button id="btn-filter"
-                            class="flex items-center gap-1.5 px-4 py-2 border rounded-xl border-[#02A6E0] text-[#02A6E0] text-sm font-semibold hover:bg-blue-50 transition-colors">
+                            class="flex items-center gap-1.5 px-4 py-2 border rounded-xl border-secondary text-secondary text-sm font-semibold hover:bg-blue-50 transition-colors">
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
                                 <path stroke-linecap="round" stroke-linejoin="round"
                                     d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z">
@@ -120,7 +120,7 @@
                             Filter
                         </button>
                         <button id="btn-sort"
-                            class="flex items-center gap-1.5 px-4 py-2 border rounded-xl border-[#02A6E0] text-[#02A6E0] text-sm font-semibold hover:bg-blue-50 transition-colors">
+                            class="flex items-center gap-1.5 px-4 py-2 border rounded-xl border-secondary text-secondary text-sm font-semibold hover:bg-blue-50 transition-colors">
                             <span class="mr-1 mt-0.5">
                                 <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"
                                     stroke-width="3">
@@ -131,7 +131,7 @@
                         </button>
                     </div>
                     <button id="toggle-layout-btn"
-                        class="p-2 border rounded-xl border-[#02A6E0] text-[#02A6E0] hover:bg-blue-50 transition-colors">
+                        class="p-2 border rounded-xl border-secondary text-secondary hover:bg-blue-50 transition-colors">
                         <!-- Icon Grid default (since it's in grid mode by default initially it should show switch to list, but looking at layout it might be standard to show grid icon. Wait, the user wants grid by default, so the icon should probably be a list icon to switch TO list. Let's make it list icon) -->
                         <svg id="layout-icon" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"
                             stroke-width="2">
@@ -150,7 +150,7 @@
                             <img src="{{ $laporan['image'] }}" alt="{{ $laporan['title'] }}" class="w-full h-full object-cover">
                         </div>
                         <div class="campaign-text-wrapper w-full p-3 flex flex-col flex-1">
-                            <h3 class="font-bold text-xs leading-snug text-[#213F9A] line-clamp-2 h-8">{{ $laporan['title'] }}</h3>
+                            <h3 class="font-bold text-xs leading-snug text-primary line-clamp-2 h-8">{{ $laporan['title'] }}</h3>
                             <p class="news-summary text-[10px] text-gray-500 mt-1.5 line-clamp-2 flex-grow">{{ $laporan['summary'] }}</p>
                             <div class="mt-auto pt-2 text-wrapper-bottom w-full">
                                 <div class="flex items-center text-gray-400 text-[9px] font-medium">
@@ -173,7 +173,7 @@
                                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
                                 </span>
                             @else
-                                <a href="{{ $laporans->previousPageUrl() }}" class="p-1.5 border border-gray-200 text-gray-400 rounded-lg hover:bg-blue-50 hover:text-[#02A6E0] hover:border-[#02A6E0] transition-colors">
+                                <a href="{{ $laporans->previousPageUrl() }}" class="p-1.5 border border-gray-200 text-gray-400 rounded-lg hover:bg-blue-50 hover:text-secondary hover:border-secondary transition-colors">
                                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
                                 </a>
                             @endif
@@ -181,15 +181,15 @@
                             {{-- Page Numbers --}}
                             @foreach(range(1, $laporans->lastPage()) as $i)
                                 @if($i == $laporans->currentPage())
-                                    <span class="w-8 h-8 flex items-center justify-center bg-[#02A6E0] text-white font-medium rounded-lg text-sm shadow-sm transition-colors">{{ $i }}</span>
+                                    <span class="w-8 h-8 flex items-center justify-center bg-secondary text-white font-medium rounded-lg text-sm shadow-sm transition-colors">{{ $i }}</span>
                                 @else
-                                    <a href="{{ $laporans->url($i) }}" class="w-8 h-8 flex items-center justify-center border border-gray-200 text-gray-600 font-medium rounded-lg text-sm hover:bg-blue-50 hover:text-[#02A6E0] hover:border-[#02A6E0] transition-colors">{{ $i }}</a>
+                                    <a href="{{ $laporans->url($i) }}" class="w-8 h-8 flex items-center justify-center border border-gray-200 text-gray-600 font-medium rounded-lg text-sm hover:bg-blue-50 hover:text-secondary hover:border-secondary transition-colors">{{ $i }}</a>
                                 @endif
                             @endforeach
 
                             {{-- Next Page --}}
                             @if ($laporans->hasMorePages())
-                                <a href="{{ $laporans->nextPageUrl() }}" class="p-1.5 border border-gray-200 text-gray-400 rounded-lg hover:bg-blue-50 hover:text-[#02A6E0] hover:border-[#02A6E0] transition-colors">
+                                <a href="{{ $laporans->nextPageUrl() }}" class="p-1.5 border border-gray-200 text-gray-400 rounded-lg hover:bg-blue-50 hover:text-secondary hover:border-secondary transition-colors">
                                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
                                 </a>
                             @else
@@ -218,9 +218,9 @@
                 <div class="w-12 h-1.5 bg-gray-200 rounded-full"></div>
             </div>
             <div class="px-5 pb-3 border-b border-gray-100 flex justify-between items-center mt-2">
-                <h3 id="sheet-title" class="font-bold text-[#213F9A] text-lg">Menu</h3>
+                <h3 id="sheet-title" class="font-bold text-primary text-lg">Menu</h3>
                 <button id="close-sheet-btn"
-                    class="text-gray-400 hover:text-[#02A6E0] p-1 bg-gray-50 rounded-full transition-colors">
+                    class="text-gray-400 hover:text-secondary p-1 bg-gray-50 rounded-full transition-colors">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12">
                         </path>
@@ -403,29 +403,29 @@
                     <div>
                         <h4 class="font-bold text-sm mb-3 text-gray-700">Kategori Program</h4>
                         <div class="flex flex-wrap gap-2">
-                            <button class="px-4 py-2 border border-[#02A6E0] bg-blue-50 text-[#02A6E0] rounded-full text-xs font-semibold scale-95 hover:scale-100 transition-transform">Semua</button>
-                            <button class="px-4 py-2 border border-gray-200 text-gray-600 rounded-full text-xs hover:border-[#02A6E0] hover:text-[#02A6E0] transition-colors">Kurban</button>
-                            <button class="px-4 py-2 border border-gray-200 text-gray-600 rounded-full text-xs hover:border-[#02A6E0] hover:text-[#02A6E0] transition-colors">Zakat</button>
-                            <button class="px-4 py-2 border border-gray-200 text-gray-600 rounded-full text-xs hover:border-[#02A6E0] hover:text-[#02A6E0] transition-colors">Kemanusiaan</button>
-                            <button class="px-4 py-2 border border-gray-200 text-gray-600 rounded-full text-xs hover:border-[#02A6E0] hover:text-[#02A6E0] transition-colors">Pendidikan</button>
+                            <button class="px-4 py-2 border border-secondary bg-blue-50 text-secondary rounded-full text-xs font-semibold scale-95 hover:scale-100 transition-transform">Semua</button>
+                            <button class="px-4 py-2 border border-gray-200 text-gray-600 rounded-full text-xs hover:border-secondary hover:text-secondary transition-colors">Kurban</button>
+                            <button class="px-4 py-2 border border-gray-200 text-gray-600 rounded-full text-xs hover:border-secondary hover:text-secondary transition-colors">Zakat</button>
+                            <button class="px-4 py-2 border border-gray-200 text-gray-600 rounded-full text-xs hover:border-secondary hover:text-secondary transition-colors">Kemanusiaan</button>
+                            <button class="px-4 py-2 border border-gray-200 text-gray-600 rounded-full text-xs hover:border-secondary hover:text-secondary transition-colors">Pendidikan</button>
                         </div>
                     </div>
-                    <button class="w-full bg-[#02A6E0] text-white font-bold py-3.5 rounded-xl shadow mt-6 hover:bg-[#213F9A] transition-colors" onclick="closeSheet()">Terapkan Filter</button>
+                    <button class="w-full bg-secondary text-white font-bold py-3.5 rounded-xl shadow mt-6 hover:bg-primary transition-colors" onclick="closeSheet()">Terapkan Filter</button>
                 </div>
             `;
 
             const sortHtml = `
                 <div class="space-y-3">
-                    <label class="flex items-center justify-between p-4 border border-[#02A6E0] bg-blue-50/50 rounded-xl cursor-pointer transition-colors shadow-sm">
-                        <span class="font-semibold text-sm text-[#213F9A]">Terbaru</span>
-                        <input type="radio" name="sort" checked class="w-4 h-4 text-[#02A6E0] focus:ring-[#02A6E0]">
+                    <label class="flex items-center justify-between p-4 border border-secondary bg-blue-50/50 rounded-xl cursor-pointer transition-colors shadow-sm">
+                        <span class="font-semibold text-sm text-primary">Terbaru</span>
+                        <input type="radio" name="sort" checked class="w-4 h-4 text-secondary focus:ring-secondary">
                     </label>
-                    <label class="flex items-center justify-between p-4 border border-gray-100 bg-white rounded-xl cursor-pointer hover:border-[#02A6E0] hover:bg-blue-50/30 transition-colors">
+                    <label class="flex items-center justify-between p-4 border border-gray-100 bg-white rounded-xl cursor-pointer hover:border-secondary hover:bg-blue-50/30 transition-colors">
                         <span class="font-medium text-sm text-gray-700">Terlama</span>
-                        <input type="radio" name="sort" class="w-4 h-4 text-[#02A6E0] focus:ring-[#02A6E0]">
+                        <input type="radio" name="sort" class="w-4 h-4 text-secondary focus:ring-secondary">
                     </label>
                 </div>
-                <button class="w-full bg-[#02A6E0] text-white font-bold py-3.5 rounded-xl shadow mt-6 hover:bg-[#213F9A] transition-colors" onclick="closeSheet()">Terapkan Urutan</button>
+                <button class="w-full bg-secondary text-white font-bold py-3.5 rounded-xl shadow mt-6 hover:bg-primary transition-colors" onclick="closeSheet()">Terapkan Urutan</button>
             `;
 
             function openSheet(title, html) {
