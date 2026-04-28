@@ -1,5 +1,5 @@
 <!-- Floating WA Button -->
-<a href="#"
+<a href="https://wa.me/6285119982064"
     class="fixed bottom-24 right-4 lg:right-[calc(50%-13rem)] w-12 h-12 bg-green-500 hover:bg-green-600 transition-colors rounded-full flex items-center justify-center text-white shadow-lg z-40">
     <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24">
         <path
