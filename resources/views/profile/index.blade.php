@@ -312,11 +312,12 @@
 
             <hr class="border-gray-100">
 
-            <!-- Lokasi Kami -->
+            <!-- Lokasi & Kontak -->
             <div>
-                <h3 class="text-sm font-bold text-gray-400 uppercase tracking-widest mb-4">Lokasi Kami</h3>
+                <h3 class="text-sm font-bold text-gray-400 uppercase tracking-widest mb-4">Lokasi & Kontak</h3>
 
-                <div class="bg-gray-50 rounded-2xl p-2 border border-gray-100 space-y-3 shadow-sm">
+                <div class="bg-gray-50 rounded-2xl p-2 border border-gray-100 space-y-4 shadow-sm pb-5">
+                    <!-- Map Container -->
                     <div
                         class="w-full aspect-[4/3] rounded-xl overflow-hidden relative border border-gray-200/50 bg-gray-200">
                         <iframe
@@ -324,22 +325,65 @@
                             class="w-full h-full" style="border:0;" allowfullscreen="" loading="lazy"
                             referrerpolicy="no-referrer-when-downgrade"></iframe>
                     </div>
-                    <div class="flex items-start gap-3 px-2 pb-2">
-                        <div
-                            class="w-8 h-8 rounded-full bg-blue-50 text-secondary flex items-center justify-center shrink-0 mt-0.5">
-                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.243-4.243a8 8 0 1111.314 0z">
-                                </path>
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
-                            </svg>
+
+                    <!-- Contact Details -->
+                    <div class="px-2 space-y-5">
+                        <!-- Alamat -->
+                        <div class="flex items-start gap-3">
+                            <div
+                                class="w-8 h-8 rounded-full bg-blue-50 text-secondary flex items-center justify-center shrink-0 mt-0.5">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.243-4.243a8 8 0 1111.314 0z">
+                                    </path>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-xs text-gray-800 font-bold mb-0.5">Kantor Pusat TemanBaik.id:</p>
+                                <p class="text-[10px] text-gray-500 font-medium leading-relaxed">
+                                    Jl. Wisma Trosobo II No.5, Trosobo, Kec. Taman, Kabupaten Sidoarjo, Jawa Timur 61257
+                                </p>
+                            </div>
                         </div>
-                        <div>
-                            <p class="text-xs text-gray-800 font-bold mb-0.5 tracking-wide">Kantor Pusat TemanBaik.ID
-                            </p>
-                            <p class="text-[10px] text-gray-500 font-medium leading-relaxed">Sesuai jam operasional.
-                                Buka peta untuk melihat rute dari lokasi Anda.</p>
+
+                        <!-- Telepon -->
+                        <div class="flex items-start gap-3">
+                            <div
+                                class="w-8 h-8 rounded-full bg-blue-50 text-secondary flex items-center justify-center shrink-0 mt-0.5">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z">
+                                    </path>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-xs text-gray-800 font-bold mb-0.5">Hotline Whatsapp:</p>
+                                <a href="https://wa.me/6285119982064"
+                                    class="text-[10px] text-secondary font-bold hover:underline">
+                                    +62 851-1998-2064
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Website -->
+                        <div class="flex items-start gap-3">
+                            <div
+                                class="w-8 h-8 rounded-full bg-blue-50 text-secondary flex items-center justify-center shrink-0 mt-0.5">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1">
+                                    </path>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-xs text-gray-800 font-bold mb-0.5">Website Company Profile:</p>
+                                <a href="https://profile.temanbaik.id" target="_blank"
+                                    class="text-[10px] text-secondary font-bold hover:underline">
+                                    https://profile.temanbaik.id
+                                </a>
+                            </div>
                         </div>
                     </div>
                 </div>
