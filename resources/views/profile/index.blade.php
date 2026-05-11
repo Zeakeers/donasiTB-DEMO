@@ -169,18 +169,19 @@
                         <span class="text-xs font-semibold text-gray-800">Notaris: Nur Aini Putri Atmadja S.H.,
                             M.Kn.</span>
                     </div>
-
-                    <div class="flex justify-between items-center pt-1">
-                        <div class="flex flex-col gap-1">
-                            <span class="text-[10px] text-gray-500 font-bold uppercase tracking-wider">Izin LKS
-                                Dinsos</span>
-                            <span class="text-xs font-semibold text-primary">400.9/6099/2025</span>
-                        </div>
-                        <div class="flex flex-col gap-1 text-right">
-                            <span class="text-[10px] text-gray-500 font-bold uppercase tracking-wider">Mitra Resmi
-                                ULZ</span>
-                            <span class="text-xs font-semibold text-secondary">LAZ Taman Zakat</span>
-                        </div>
+                    <div class="flex flex-col gap-1 pb-4 border-b border-gray-200/60">
+                        <span class="text-[10px] text-gray-500 font-bold uppercase tracking-wider">Nomor NIB</span>
+                        <span class="text-xs font-semibold text-gray-800">2802240095823</span>
+                    </div>
+                    <div class="flex flex-col gap-1 pb-4 border-b border-gray-200/60">
+                        <span class="text-[10px] text-gray-500 font-bold uppercase tracking-wider">Izin LKS
+                            Dinsos</span>
+                        <span class="text-xs font-semibold text-gray-800">400.9/6099/2025</span>
+                    </div>
+                    <div class="flex flex-col gap-1 pt-1">
+                        <span class="text-[10px] text-gray-500 font-bold uppercase tracking-wider">Mitra Resmi
+                            ULZ</span>
+                        <span class="text-xs font-semibold text-gray-800">LAZ Taman Zakat</span>
                     </div>
                 </div>
             </div>
@@ -361,7 +362,7 @@
                             <div>
                                 <p class="text-xs text-gray-800 font-bold mb-0.5">Hotline Whatsapp:</p>
                                 <a href="https://wa.me/6285119982064"
-                                    class="text-[10px] text-secondary font-bold hover:underline">
+                                    class="text-[10px] text-gray-800 font-bold hover:underline">
                                     +62 851-1998-2064
                                 </a>
                             </div>
@@ -380,7 +381,7 @@
                             <div>
                                 <p class="text-xs text-gray-800 font-bold mb-0.5">Website Company Profile:</p>
                                 <a href="https://profile.temanbaik.id" target="_blank"
-                                    class="text-[10px] text-secondary font-bold hover:underline">
+                                    class="text-[10px] text-gray-800 font-bold hover:underline">
                                     https://profile.temanbaik.id
                                 </a>
                             </div>
