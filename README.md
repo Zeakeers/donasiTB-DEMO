@@ -31,7 +31,7 @@ Ikuti langkah-langkah di bawah ini untuk menjalankan proyek di lingkungan lokal 
 ### Instalasi Backend
 1. **Clone repositori**:
    ```bash
-   git clone [URL-REPOSI-ANDA]
+   git clone https://github.com/Zeakeers/donasiTB-DEMO.git
    cd donasiTB
    ```
 
